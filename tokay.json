@@ -9280,18 +9280,6 @@
             "fqname": [
               "IComponentStore/default"
             ]
-          },
-          {
-            "$": {
-              "format": "aidl"
-            },
-            "name": [
-              "hardware.google.ril_ext"
-            ],
-            "fqname": [
-              "IRilExt/slot1",
-              "IRilExt/slot2"
-            ]
           }
         ],
         "matrix": [
