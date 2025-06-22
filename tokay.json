@@ -3270,7 +3270,6 @@
       "vendor/bin/hw/android.hardware.thermal-service.pixel",
       "vendor/bin/hw/android.hardware.usb-service",
       "vendor/bin/hw/android.hardware.usb.gadget-service",
-      "vendor/bin/hw/disable_contaminant_detection.sh",
       "vendor/bin/hw/hostapd",
       "vendor/bin/hw/wpa_supplicant",
       "vendor/bin/hwclock",
@@ -3550,7 +3549,6 @@
       "vendor/etc/selinux/vndservice_contexts",
       "vendor/etc/sysconfig/component-overrides.xml",
       "vendor/etc/sysconfig/tokay-component-overrides.xml",
-      "vendor/etc/task_profiles.json",
       "vendor/etc/vintf/compatibility_matrix.xml",
       "vendor/etc/vintf/manifest.xml",
       "vendor/etc/vintf/manifest/android.hardware.drm-service.clearkey.xml",
@@ -3969,7 +3967,6 @@
           "ro.config.notification_sound": "pixiedust.ogg",
           "ro.com.android.dataroaming": "true",
           "ro.boot.vendor.overlay.theme": "com.android.internal.systemui.navbar.gestural",
-          "vendor.powerhal.adpf.rate": "16666666",
           "persist.bluetooth.bqr.min_interval_ms": "500",
           "persist.sys.fuse.passthrough.enable": "true",
           "ro.postinstall.fstab.prefix": "/product",
@@ -4098,7 +4095,6 @@
           "hypervisor.memory_reclaim.supported": "1",
           "vendor.powerhal.apf_disabled": "false",
           "vendor.powerhal.apf_enabled": "true",
-          "ro.oem_unlock_supported": "1",
           "debug.sf.enable_adpf_cpu_hint": "true",
           "debug.hwui.use_hint_manager": "true",
           "debug.sf.use_phase_offsets_as_durations": "1",
@@ -4133,14 +4129,7 @@
           "ro.vendor.primarydisplay.google-tk4c.temperature_path": "/dev/thermal/tz-by-name/disp_therm/temp",
           "ro.vendor.display.read_temp_interval": "30",
           "persist.vendor.usb.displayport.enabled": "1",
-          "persist.sys.hdcp_checking": "drm-only",
-          "persist.vendor.modem.extensive_logging_enabled": "false",
           "persist.vendor.verbose_logging_enabled": "false",
-          "persist.vendor.radio.multisim_switch_support": "true",
-          "aaudio.mmap_policy": "2",
-          "aaudio.mmap_exclusive_policy": "2",
-          "aaudio.hw_burst_min_usec": "2000",
-          "audio.spatializer.effect.util_clamp_min": "300",
           "debug.slsi_platform": "1",
           "debug.hwc.winupdate": "1",
           "debug.sf.disable_backpressure": "0",
@@ -4150,10 +4139,6 @@
           "vendor.camera.multicam.enable_p23_multicam": "true",
           "persist.sys.sf.color_saturation": "1.0",
           "ro.vendor.ddk.set.afbc": "1",
-          "debug.c2.use_dmabufheaps": "1",
-          "media.c2.dmabuf.padding": "512",
-          "debug.stagefright.ccodec_delayed_params": "1",
-          "ro.vendor.gpu.dataspace": "1",
           "debug.stagefright.c2-poolmask": "1507328",
           "debug.stagefright.c2inputsurface": "-1",
           "media.c2.hal.selection": "aidl",
@@ -584494,21 +584479,6 @@
         ],
         "tags": [
           "optional"
-        ]
-      },
-      "disable_contaminant_detection.sh": {
-        "class": [
-          "EXECUTABLES"
-        ],
-        "installed": [
-          "out/target/product/tokay/vendor/bin/hw/disable_contaminant_detection.sh"
-        ],
-        "module_name": "disable_contaminant_detection.sh",
-        "path": [
-          "device/google/zumapro"
-        ],
-        "supported_variants": [
-          "DEVICE"
         ]
       },
       "disable_embedded_profile_dm": {
@@ -1280520,24 +1280490,6 @@
         "module_name": "vendor-device_google_caimito_tokay-etc_sysconfig-0",
         "path": [
           "device/google/caimito/tokay"
-        ],
-        "supported_variants": [
-          "DEVICE"
-        ],
-        "system_shared_libs": [
-          "none"
-        ],
-        "tags": [
-          "optional"
-        ]
-      },
-      "vendor-device_google_zumapro-etc-0": {
-        "class": [
-          "ETC"
-        ],
-        "module_name": "vendor-device_google_zumapro-etc-0",
-        "path": [
-          "device/google/zumapro"
         ],
         "supported_variants": [
           "DEVICE"
