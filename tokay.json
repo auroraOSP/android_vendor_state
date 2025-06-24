@@ -30531,6 +30531,44 @@
           "none"
         ]
       },
+      "ConnectivityResourcesOverlayComet": {
+        "class": [
+          "ETC"
+        ],
+        "installed": [
+          "out/target/product/tokay/product/overlay/ConnectivityResourcesOverlayComet.apk"
+        ],
+        "make_generated_module_info": "true",
+        "module_name": "ConnectivityResourcesOverlayComet",
+        "path": [
+          "device/google/comet/rro_overlays/ConnectivityResourcesOverlayComet"
+        ],
+        "supported_variants": [
+          "DEVICE"
+        ],
+        "system_shared_libs": [
+          "none"
+        ]
+      },
+      "ConnectivityResourcesOverlayCometOverride": {
+        "class": [
+          "ETC"
+        ],
+        "installed": [
+          "out/target/product/tokay/product/overlay/ConnectivityResourcesOverlayCometOverride.apk"
+        ],
+        "make_generated_module_info": "true",
+        "module_name": "ConnectivityResourcesOverlayCometOverride",
+        "path": [
+          "device/google/comet/rro_overlays/ConnectivityResourcesOverlayComet"
+        ],
+        "supported_variants": [
+          "DEVICE"
+        ],
+        "system_shared_libs": [
+          "none"
+        ]
+      },
       "ConnectivityTestPreparer": {
         "class": [
           "APPS"
@@ -100473,6 +100511,25 @@
           "DEVICE"
         ]
       },
+      "GRilServiceOverlay_CT3": {
+        "class": [
+          "ETC"
+        ],
+        "installed": [
+          "out/target/product/tokay/product/overlay/GRilServiceOverlay_CT3/GRilServiceOverlay_CT3.apk"
+        ],
+        "make_generated_module_info": "true",
+        "module_name": "GRilServiceOverlay_CT3",
+        "path": [
+          "device/google/comet/rro_overlays/GRilServiceOverlay"
+        ],
+        "supported_variants": [
+          "DEVICE"
+        ],
+        "system_shared_libs": [
+          "none"
+        ]
+      },
       "Gallery2": {
         "class": [
           "APPS"
@@ -113099,6 +113156,25 @@
           "none"
         ]
       },
+      "NfcOverlayComet": {
+        "class": [
+          "ETC"
+        ],
+        "installed": [
+          "out/target/product/tokay/product/overlay/NfcOverlayComet.apk"
+        ],
+        "make_generated_module_info": "true",
+        "module_name": "NfcOverlayComet",
+        "path": [
+          "device/google/comet/rro_overlays/NfcOverlay"
+        ],
+        "supported_variants": [
+          "DEVICE"
+        ],
+        "system_shared_libs": [
+          "none"
+        ]
+      },
       "NfcOverlayHusky": {
         "class": [
           "ETC"
@@ -113167,6 +113243,25 @@
         "module_name": "NfcOverlayShiba",
         "path": [
           "device/google/shusky/shiba/rro_overlays/NfcOverlay"
+        ],
+        "supported_variants": [
+          "DEVICE"
+        ],
+        "system_shared_libs": [
+          "none"
+        ]
+      },
+      "NfcOverlayTegu": {
+        "class": [
+          "ETC"
+        ],
+        "installed": [
+          "out/target/product/tokay/product/overlay/NfcOverlayTegu.apk"
+        ],
+        "make_generated_module_info": "true",
+        "module_name": "NfcOverlayTegu",
+        "path": [
+          "device/google/tegu/rro_overlays/NfcOverlay"
         ],
         "supported_variants": [
           "DEVICE"
@@ -140963,6 +141058,25 @@
           "none"
         ]
       },
+      "UwbOverlayCT3": {
+        "class": [
+          "ETC"
+        ],
+        "installed": [
+          "out/target/product/tokay/product/overlay/UwbOverlayCT3/UwbOverlayCT3.apk"
+        ],
+        "make_generated_module_info": "true",
+        "module_name": "UwbOverlayCT3",
+        "path": [
+          "device/google/comet/rro_overlays/UwbOverlay"
+        ],
+        "supported_variants": [
+          "DEVICE"
+        ],
+        "system_shared_libs": [
+          "none"
+        ]
+      },
       "UwbOverlayHK3": {
         "class": [
           "ETC"
@@ -140993,6 +141107,25 @@
         "module_name": "UwbOverlayKM4",
         "path": [
           "device/google/caimito/komodo/rro_overlays/UwbOverlay"
+        ],
+        "supported_variants": [
+          "DEVICE"
+        ],
+        "system_shared_libs": [
+          "none"
+        ]
+      },
+      "UwbOverlayT6pro": {
+        "class": [
+          "ETC"
+        ],
+        "installed": [
+          "out/target/product/tokay/product/overlay/UwbOverlayT6pro/UwbOverlayT6pro.apk"
+        ],
+        "make_generated_module_info": "true",
+        "module_name": "UwbOverlayT6pro",
+        "path": [
+          "device/google/tangorpro/rro_overlays/UwbOverlay"
         ],
         "supported_variants": [
           "DEVICE"
@@ -147263,6 +147396,63 @@
         "module_name": "WifiOverlay2024Mid",
         "path": [
           "device/google/akita/rro_overlays/WifiOverlay"
+        ],
+        "supported_variants": [
+          "DEVICE"
+        ],
+        "system_shared_libs": [
+          "none"
+        ]
+      },
+      "WifiOverlay2024Mid_CT3": {
+        "class": [
+          "ETC"
+        ],
+        "installed": [
+          "out/target/product/tokay/product/overlay/WifiOverlay2024Mid_CT3/WifiOverlay2024Mid_CT3.apk"
+        ],
+        "make_generated_module_info": "true",
+        "module_name": "WifiOverlay2024Mid_CT3",
+        "path": [
+          "device/google/comet/rro_overlays/WifiOverlay"
+        ],
+        "supported_variants": [
+          "DEVICE"
+        ],
+        "system_shared_libs": [
+          "none"
+        ]
+      },
+      "WifiOverlay2024_M25": {
+        "class": [
+          "ETC"
+        ],
+        "installed": [
+          "out/target/product/tokay/product/overlay/WifiOverlay2024_M25/WifiOverlay2024_M25.apk"
+        ],
+        "make_generated_module_info": "true",
+        "module_name": "WifiOverlay2024_M25",
+        "path": [
+          "device/google/tegu/rro_overlays/WifiOverlay"
+        ],
+        "supported_variants": [
+          "DEVICE"
+        ],
+        "system_shared_libs": [
+          "none"
+        ]
+      },
+      "WifiOverlayT6pro": {
+        "class": [
+          "ETC"
+        ],
+        "installed": [
+          "out/target/product/tokay/product/overlay/WifiOverlayT6pro/WifiOverlayT6pro.apk"
+        ],
+        "make_generated_module_info": "true",
+        "module_name": "WifiOverlayT6pro",
+        "path": [
+          "device/google/tangorpro/rro_overlays/WifiOverlay"
         ],
         "supported_variants": [
           "DEVICE"
