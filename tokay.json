@@ -3834,7 +3834,7 @@
           "ro.build.version.release": "16",
           "ro.build.version.release_or_codename": "16",
           "ro.build.version.release_or_preview_display": "16",
-          "ro.build.version.security_patch": "2025-06-05",
+          "ro.build.version.security_patch": "2025-07-01",
           "ro.build.version.base_os": "",
           "ro.build.version.min_supported_target_sdk": "28",
           "ro.build.date": "Tue Jun 17 21:03:22 UTC 2025",
@@ -4007,7 +4007,7 @@
           "ro.product.first_api_level": "34",
           "ro.board.api_level": "202504",
           "ro.board.api_frozen": "true",
-          "ro.vendor.build.security_patch": "2025-06-05",
+          "ro.vendor.build.security_patch": "2025-07-01",
           "ro.product.board": "tokay",
           "ro.board.platform": "zumapro",
           "ro.hwui.use_vulkan": "true",
@@ -131277,6 +131277,25 @@
           "none"
         ]
       },
+      "SettingsOverlayG03Z5": {
+        "class": [
+          "ETC"
+        ],
+        "installed": [
+          "out/target/product/tokay/product/overlay/SettingsOverlayG03Z5.apk"
+        ],
+        "make_generated_module_info": "true",
+        "module_name": "SettingsOverlayG03Z5",
+        "path": [
+          "device/google/pantah/panther/overlay_packages/SettingsOverlayG03Z5"
+        ],
+        "supported_variants": [
+          "DEVICE"
+        ],
+        "system_shared_libs": [
+          "none"
+        ]
+      },
       "SettingsOverlayG0DZQ": {
         "class": [
           "ETC"
@@ -131315,6 +131334,44 @@
           "none"
         ]
       },
+      "SettingsOverlayGE2AE": {
+        "class": [
+          "ETC"
+        ],
+        "installed": [
+          "out/target/product/tokay/product/overlay/SettingsOverlayGE2AE.apk"
+        ],
+        "make_generated_module_info": "true",
+        "module_name": "SettingsOverlayGE2AE",
+        "path": [
+          "device/google/pantah/cheetah/overlay_packages/SettingsOverlayGE2AE"
+        ],
+        "supported_variants": [
+          "DEVICE"
+        ],
+        "system_shared_libs": [
+          "none"
+        ]
+      },
+      "SettingsOverlayGFE4J": {
+        "class": [
+          "ETC"
+        ],
+        "installed": [
+          "out/target/product/tokay/product/overlay/SettingsOverlayGFE4J.apk"
+        ],
+        "make_generated_module_info": "true",
+        "module_name": "SettingsOverlayGFE4J",
+        "path": [
+          "device/google/pantah/cheetah/overlay_packages/SettingsOverlayGFE4J"
+        ],
+        "supported_variants": [
+          "DEVICE"
+        ],
+        "system_shared_libs": [
+          "none"
+        ]
+      },
       "SettingsOverlayGHL1X": {
         "class": [
           "ETC"
@@ -131334,6 +131391,44 @@
           "none"
         ]
       },
+      "SettingsOverlayGP4BC": {
+        "class": [
+          "ETC"
+        ],
+        "installed": [
+          "out/target/product/tokay/product/overlay/SettingsOverlayGP4BC.apk"
+        ],
+        "make_generated_module_info": "true",
+        "module_name": "SettingsOverlayGP4BC",
+        "path": [
+          "device/google/pantah/cheetah/overlay_packages/SettingsOverlayGP4BC"
+        ],
+        "supported_variants": [
+          "DEVICE"
+        ],
+        "system_shared_libs": [
+          "none"
+        ]
+      },
+      "SettingsOverlayGQML3": {
+        "class": [
+          "ETC"
+        ],
+        "installed": [
+          "out/target/product/tokay/product/overlay/SettingsOverlayGQML3.apk"
+        ],
+        "make_generated_module_info": "true",
+        "module_name": "SettingsOverlayGQML3",
+        "path": [
+          "device/google/pantah/panther/overlay_packages/SettingsOverlayGQML3"
+        ],
+        "supported_variants": [
+          "DEVICE"
+        ],
+        "system_shared_libs": [
+          "none"
+        ]
+      },
       "SettingsOverlayGTU8P": {
         "class": [
           "ETC"
@@ -131345,6 +131440,44 @@
         "module_name": "SettingsOverlayGTU8P",
         "path": [
           "device/google/tangorpro/tangorpro/overlay_packages/SettingsOverlayGTU8P"
+        ],
+        "supported_variants": [
+          "DEVICE"
+        ],
+        "system_shared_libs": [
+          "none"
+        ]
+      },
+      "SettingsOverlayGVU6C": {
+        "class": [
+          "ETC"
+        ],
+        "installed": [
+          "out/target/product/tokay/product/overlay/SettingsOverlayGVU6C.apk"
+        ],
+        "make_generated_module_info": "true",
+        "module_name": "SettingsOverlayGVU6C",
+        "path": [
+          "device/google/pantah/panther/overlay_packages/SettingsOverlayGVU6C"
+        ],
+        "supported_variants": [
+          "DEVICE"
+        ],
+        "system_shared_libs": [
+          "none"
+        ]
+      },
+      "SettingsOverlayGVU6C_VN": {
+        "class": [
+          "ETC"
+        ],
+        "installed": [
+          "out/target/product/tokay/product/overlay/SettingsOverlayGVU6C_VN.apk"
+        ],
+        "make_generated_module_info": "true",
+        "module_name": "SettingsOverlayGVU6C_VN",
+        "path": [
+          "device/google/pantah/panther/overlay_packages/SettingsOverlayGVU6C_VN"
         ],
         "supported_variants": [
           "DEVICE"
