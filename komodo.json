@@ -2865,6 +2865,9 @@
       "product/app/PhotoTable/oat/arm64/PhotoTable.odex",
       "product/app/PhotoTable/oat/arm64/PhotoTable.vdex",
       "product/app/PhotoTable/PhotoTable.apk",
+      "product/app/SafetyRegulatoryInfo/oat/arm64/SafetyRegulatoryInfo.odex",
+      "product/app/SafetyRegulatoryInfo/oat/arm64/SafetyRegulatoryInfo.vdex",
+      "product/app/SafetyRegulatoryInfo/SafetyRegulatoryInfo.apk",
       "product/app/ThemesStub/ThemesStub.apk",
       "product/app/TrichromeChrome/TrichromeChrome.apk",
       "product/app/TrichromeLibrary/TrichromeLibrary.apk",
@@ -3144,8 +3147,6 @@
       "product/media/audio/ui/VideoStop.ogg",
       "product/media/audio/ui/WirelessChargingStarted.ogg",
       "product/overlay/CompanionDeviceManager__nosdcard__auto_generated_characteristics_rro.apk",
-      "product/overlay/ConnectivityOverlay.apk",
-      "product/overlay/ConnectivityResourcesOverlayCaimitoOverride.apk",
       "product/overlay/DisplayCutoutAvoidAppsInCutout/AvoidAppsInCutoutOverlay.apk",
       "product/overlay/DisplayCutoutEmulationCorner/DisplayCutoutEmulationCornerOverlay.apk",
       "product/overlay/DisplayCutoutEmulationDouble/DisplayCutoutEmulationDoubleOverlay.apk",
@@ -3157,19 +3158,19 @@
       "product/overlay/DisplayCutoutNoCutout/NoCutoutOverlay.apk",
       "product/overlay/FontNotoSerifSource/FontNotoSerifSourceOverlay.apk",
       "product/overlay/framework-res__nosdcard__auto_generated_characteristics_rro.apk",
+      "product/overlay/GosOverlay.apk",
+      "product/overlay/GosSettingsOverlay.apk",
+      "product/overlay/GosTelephonyOverlay.apk",
+      "product/overlay/GosTelephonyProviderOverlay.apk",
       "product/overlay/NavigationBarMode3Button/NavigationBarMode3ButtonOverlay.apk",
       "product/overlay/NavigationBarModeGestural/NavigationBarModeGesturalOverlay.apk",
-      "product/overlay/NfcOverlayKomodo.apk",
       "product/overlay/NotesRoleEnabled/NotesRoleEnabledOverlay.apk",
       "product/overlay/SettingsGoogleSyntheticOverlay.apk",
       "product/overlay/SettingsIntelligenceGoogleSyntheticOverlay.apk",
-      "product/overlay/SettingsKomodoOverlay.apk",
       "product/overlay/SystemUIGoogleSyntheticOverlay.apk",
       "product/overlay/TelephonyProvider__nosdcard__auto_generated_characteristics_rro.apk",
       "product/overlay/TeleService__nosdcard__auto_generated_characteristics_rro.apk",
       "product/overlay/TransparentNavigationBar/TransparentNavigationBarOverlay.apk",
-      "product/overlay/UwbOverlayKM4/UwbOverlayKM4.apk",
-      "product/overlay/WifiOverlay2024/WifiOverlay2024.apk",
       "product/priv-app/AppStore/AppStore.apk",
       "product/priv-app/AppStore/oat/arm64/AppStore.odex",
       "product/priv-app/AppStore/oat/arm64/AppStore.vdex",
@@ -3711,17 +3712,7 @@
       "vendor/odm/etc/selinux/odm_property_contexts",
       "vendor/odm/etc/selinux/odm_seapp_contexts",
       "vendor/odm/etc/selinux/odm_sepolicy.cil",
-      "vendor/odm/etc/selinux/odm_service_contexts",
-      "vendor/overlay/DeviceDiagnostics__komodo__auto_generated_rro_vendor.apk",
-      "vendor/overlay/EmergencyInfo__komodo__auto_generated_rro_vendor.apk",
-      "vendor/overlay/framework-res__komodo__auto_generated_rro_vendor.apk",
-      "vendor/overlay/Settings__komodo__auto_generated_rro_vendor.apk",
-      "vendor/overlay/SettingsProvider__komodo__auto_generated_rro_vendor.apk",
-      "vendor/overlay/StorageManager__komodo__auto_generated_rro_vendor.apk",
-      "vendor/overlay/SystemUI__komodo__auto_generated_rro_vendor.apk",
-      "vendor/overlay/TelephonyProvider__komodo__auto_generated_rro_vendor.apk",
-      "vendor/overlay/TeleService__komodo__auto_generated_rro_vendor.apk",
-      "vendor/overlay/Traceur__komodo__auto_generated_rro_vendor.apk"
+      "vendor/odm/etc/selinux/odm_service_contexts"
     ],
     "vendor_dlkm": [
       "vendor_dlkm/etc/build.prop",
@@ -3820,20 +3811,20 @@
           "ro.system.product.cpu.abilist": "arm64-v8a",
           "ro.system.product.cpu.abilist32": "",
           "ro.system.product.cpu.abilist64": "arm64-v8a",
-          "ro.system.build.date": "Sat Jun 28 14:54:22 UTC 2025",
-          "ro.system.build.date.utc": "1751122462",
-          "ro.system.build.fingerprint": "google/komodo/komodo:16/BP2A.250605.031.A2/2025062800:user/test-keys",
+          "ro.system.build.date": "Sun Jun 29 00:00:00 UTC 2025",
+          "ro.system.build.date.utc": "1751155200",
+          "ro.system.build.fingerprint": "google/komodo/komodo:16/BP2A.250605.031.A2/2025062900:user/test-keys",
           "ro.system.build.id": "BP2A.250605.031.A2",
           "ro.system.build.tags": "test-keys",
           "ro.system.build.type": "user",
-          "ro.system.build.version.incremental": "2025062800",
+          "ro.system.build.version.incremental": "2025062900",
           "ro.system.build.version.release": "16",
           "ro.system.build.version.release_or_codename": "16",
           "ro.system.build.version.sdk": "36",
           "ro.system.build.version.sdk_full": "36.0",
           "ro.build.id": "BP2A.250605.031.A2",
-          "ro.build.display.id": "2025062800 test-keys",
-          "ro.build.version.incremental": "2025062800",
+          "ro.build.display.id": "2025062900 test-keys",
+          "ro.build.version.incremental": "2025062900",
           "ro.build.version.sdk": "36",
           "ro.build.version.sdk_full": "36.0",
           "ro.build.version.preview_sdk": "0",
@@ -3847,8 +3838,8 @@
           "ro.build.version.security_patch": "2025-07-01",
           "ro.build.version.base_os": "",
           "ro.build.version.min_supported_target_sdk": "28",
-          "ro.build.date": "Sat Jun 28 14:54:22 UTC 2025",
-          "ro.build.date.utc": "1751122462",
+          "ro.build.date": "Sun Jun 29 00:00:00 UTC 2025",
+          "ro.build.date.utc": "1751155200",
           "ro.build.type": "user",
           "ro.build.user": "android-user",
           "ro.build.host": "r-0123456789abcdef-0123",
@@ -3858,7 +3849,7 @@
           "ro.product.locale": "en-US",
           "ro.wifi.channels": "",
           "ro.build.product": "komodo",
-          "ro.build.description": "komodo-user 16 BP2A.250605.031.A2 2025062800 test-keys",
+          "ro.build.description": "komodo-user 16 BP2A.250605.031.A2 2025062900 test-keys",
           "ro.treble.enabled": "true",
           "ro.llndk.api_level": "202504",
           "ro.actionable_compatible_property.enabled": "true",
@@ -3929,13 +3920,13 @@
           "ro.product.system_ext.manufacturer": "Google",
           "ro.product.system_ext.model": "Pixel 9 Pro XL",
           "ro.product.system_ext.name": "komodo",
-          "ro.system_ext.build.date": "Sat Jun 28 14:54:22 UTC 2025",
-          "ro.system_ext.build.date.utc": "1751122462",
-          "ro.system_ext.build.fingerprint": "google/komodo/komodo:16/BP2A.250605.031.A2/2025062800:user/test-keys",
+          "ro.system_ext.build.date": "Sun Jun 29 00:00:00 UTC 2025",
+          "ro.system_ext.build.date.utc": "1751155200",
+          "ro.system_ext.build.fingerprint": "google/komodo/komodo:16/BP2A.250605.031.A2/2025062900:user/test-keys",
           "ro.system_ext.build.id": "BP2A.250605.031.A2",
           "ro.system_ext.build.tags": "test-keys",
           "ro.system_ext.build.type": "user",
-          "ro.system_ext.build.version.incremental": "2025062800",
+          "ro.system_ext.build.version.incremental": "2025062900",
           "ro.system_ext.build.version.release": "16",
           "ro.system_ext.build.version.release_or_codename": "16",
           "ro.system_ext.build.version.sdk": "36",
@@ -3951,13 +3942,13 @@
           "ro.product.product.manufacturer": "Google",
           "ro.product.product.model": "Pixel 9 Pro XL",
           "ro.product.product.name": "komodo",
-          "ro.product.build.date": "Sat Jun 28 14:54:22 UTC 2025",
-          "ro.product.build.date.utc": "1751122462",
-          "ro.product.build.fingerprint": "google/komodo/komodo:16/BP2A.250605.031.A2/2025062800:user/test-keys",
+          "ro.product.build.date": "Sun Jun 29 00:00:00 UTC 2025",
+          "ro.product.build.date.utc": "1751155200",
+          "ro.product.build.fingerprint": "google/komodo/komodo:16/BP2A.250605.031.A2/2025062900:user/test-keys",
           "ro.product.build.id": "BP2A.250605.031.A2",
           "ro.product.build.tags": "test-keys",
           "ro.product.build.type": "user",
-          "ro.product.build.version.incremental": "2025062800",
+          "ro.product.build.version.incremental": "2025062900",
           "ro.product.build.version.release": "16",
           "ro.product.build.version.release_or_codename": "16",
           "ro.product.build.version.sdk": "36",
@@ -3993,13 +3984,13 @@
           "ro.vendor.product.cpu.abilist": "arm64-v8a",
           "ro.vendor.product.cpu.abilist32": "",
           "ro.vendor.product.cpu.abilist64": "arm64-v8a",
-          "ro.vendor.build.date": "Tue Jun 17 21:03:22 UTC 2025",
-          "ro.vendor.build.date.utc": "1750194202",
-          "ro.vendor.build.fingerprint": "google/komodo/komodo:16/BP2A.250605.031.A2/2025061700:user/test-keys",
+          "ro.vendor.build.date": "Sun Jun 29 00:00:00 UTC 2025",
+          "ro.vendor.build.date.utc": "1751155200",
+          "ro.vendor.build.fingerprint": "google/komodo/komodo:16/BP2A.250605.031.A2/2025062900:user/test-keys",
           "ro.vendor.build.id": "BP2A.250605.031.A2",
           "ro.vendor.build.tags": "test-keys",
           "ro.vendor.build.type": "user",
-          "ro.vendor.build.version.incremental": "2025061700",
+          "ro.vendor.build.version.incremental": "2025062900",
           "ro.vendor.build.version.release": "16",
           "ro.vendor.build.version.release_or_codename": "16",
           "ro.vendor.build.version.sdk": "36",
@@ -4082,13 +4073,13 @@
           "ro.product.vendor_dlkm.manufacturer": "Google",
           "ro.product.vendor_dlkm.model": "Pixel 9 Pro XL",
           "ro.product.vendor_dlkm.name": "komodo",
-          "ro.vendor_dlkm.build.date": "Sat Jun 28 14:54:22 UTC 2025",
-          "ro.vendor_dlkm.build.date.utc": "1751122462",
-          "ro.vendor_dlkm.build.fingerprint": "google/komodo/komodo:16/BP2A.250605.031.A2/2025062800:user/test-keys",
+          "ro.vendor_dlkm.build.date": "Sun Jun 29 00:00:00 UTC 2025",
+          "ro.vendor_dlkm.build.date.utc": "1751155200",
+          "ro.vendor_dlkm.build.fingerprint": "google/komodo/komodo:16/BP2A.250605.031.A2/2025062900:user/test-keys",
           "ro.vendor_dlkm.build.id": "BP2A.250605.031.A2",
           "ro.vendor_dlkm.build.tags": "test-keys",
           "ro.vendor_dlkm.build.type": "user",
-          "ro.vendor_dlkm.build.version.incremental": "2025062800",
+          "ro.vendor_dlkm.build.version.incremental": "2025062900",
           "ro.vendor_dlkm.build.version.release": "16",
           "ro.vendor_dlkm.build.version.release_or_codename": "16",
           "ro.vendor_dlkm.build.version.sdk": "36",
@@ -4996,27 +4987,29 @@
     "product": {
       "_type": "Map",
       "data": {
-        "com.android.connectivity.resources/ServiceConnectivityResourcesConfig:integer/config_networkWakeupPacketMark": 2147483648,
-        "com.android.connectivity.resources/ServiceConnectivityResourcesConfig:integer/config_networkWakeupPacketMask": 2147483648,
-        "com.google.android.connectivity.resources/ServiceConnectivityResourcesConfig:bool/config_thread_default_enabled": false,
-        "com.android.nfc/NfcCustomization:integer-array/antenna_x": [
-          38
+        "android:integer-array/config_availableColorModes": [
+          0,
+          2,
+          3
         ],
-        "com.android.nfc/NfcCustomization:integer-array/antenna_y": [
-          50
-        ],
-        "com.android.nfc/NfcCustomization:string-array/config_skuSupportsSecureNfc": [
-          {},
-          {},
-          {}
-        ],
-        "com.android.nfc/NfcCustomization:bool/device_foldable": false,
-        "com.android.nfc/NfcCustomization:bool/nfc_observe_mode_supported": true,
-        "com.android.nfc/NfcCustomization:bool/nfcc_always_on_allowed": false,
-        "com.android.nfc/NfcCustomization:bool/polling_disable_allowed": true,
-        "com.android.nfc/NfcCustomization:bool/tag_intent_app_pref_supported": true,
-        "com.android.nfc/NfcCustomization:integer/device_height": 162,
-        "com.android.nfc/NfcCustomization:integer/device_width": 76,
+        "android:bool/config_GoogleCamera_needs_seinfo_for_access_to_accelerators": true,
+        "android:bool/config_Google_apps_can_have_special_access_to_accelerators": true,
+        "android:bool/config_supportGloveMode": true,
+        "android:bool/config_usbPortSecuritySupported": true,
+        "android:string/config_gnssPsdsType": {},
+        "android:string/config_gnssPsdsType|en-rXA": {},
+        "android:string/config_gnssPsdsType|en-rXA-neuter": {},
+        "android:string/config_gnssPsdsType|en-rXA-feminine": {},
+        "android:string/config_gnssPsdsType|en-rXA-masculine": {},
+        "android:string/config_gnssPsdsType|ar-rXB": {},
+        "android:string/config_gnssPsdsType|ar-rXB-neuter": {},
+        "android:string/config_gnssPsdsType|ar-rXB-feminine": {},
+        "android:string/config_gnssPsdsType|ar-rXB-masculine": {},
+        "android:string/config_systemTelephonyPackage": {},
+        "com.android.settings:bool/config_show_smooth_display": true,
+        "com.android.settings:integer/config_vibration_supported_intensity_levels": 3,
+        "com.android.phone:string/platform_carrier_config_package": {},
+        "com.android.providers.telephony:string/apn_source_service": {},
         "android:bool/config_enableDefaultNotes": true,
         "android:bool/config_enableDefaultNotesForWorkProfile": true,
         "android:string/notes_role_enabled_overlay_title": {},
@@ -6997,7 +6990,6 @@
         "com.android.settings:string/url_help_article_charging_optimization|ar-rXB-neuter": {},
         "com.android.settings:string/url_help_article_charging_optimization|ar-rXB-feminine": {},
         "com.android.settings:string/url_help_article_charging_optimization|ar-rXB-masculine": {},
-        "com.android.settings:string/config_regulatory_info_overlay_package_name": {},
         "com.android.systemui:string/charge_limit_discovery_notification_enable_button": {},
         "com.android.systemui:string/charge_limit_discovery_notification_enable_button|ca": {},
         "com.android.systemui:string/charge_limit_discovery_notification_enable_button|da": {},
@@ -7566,553 +7558,7 @@
         "com.android.systemui:string/keyguard_indication_charging_time_reach_charge_limit|en-rAU": {},
         "com.android.systemui:string/keyguard_indication_charging_time_reach_charge_limit|zh-rTW": {},
         "android:bool/config_navBarDefaultTransparent": true,
-        "android:string/transparent_navigation_bar_title": {},
-        "com.android.uwb.resources/UwbCustomization:bool/background_ranging_enabled": true,
-        "com.android.uwb.resources/UwbCustomization:bool/enable_filters": true,
-        "com.android.uwb.resources/UwbCustomization:bool/enable_primer_aoa": true,
-        "com.android.uwb.resources/UwbCustomization:bool/is_multicast_list_update_ntf_v2_supported": true,
-        "com.android.uwb.resources/UwbCustomization:bool/is_multicast_list_update_rsp_v2_supported": true,
-        "com.android.wifi.resources/WifiCustomization:integer-array/config_wifi_fatal_firmware_alert_error_code_list": [
-          1,
-          2,
-          3,
-          8
-        ],
-        "com.android.wifi.resources/WifiCustomization:bool/config_wifi11axSupportOverride": true,
-        "com.android.wifi.resources/WifiCustomization:bool/config_wifi5ghzSupport": true,
-        "com.android.wifi.resources/WifiCustomization:bool/config_wifi6ghzSupport": true,
-        "com.android.wifi.resources/WifiCustomization:bool/config_wifiAdjustPollRssiIntervalEnabled": true,
-        "com.android.wifi.resources/WifiCustomization:bool/config_wifiAllowNonPersistentMacRandomizationOnOpenSsids": true,
-        "com.android.wifi.resources/WifiCustomization:bool/config_wifiBridgedSoftApSupported": true,
-        "com.android.wifi.resources/WifiCustomization:bool/config_wifiChannelUtilizationOverrideEnabled": false,
-        "com.android.wifi.resources/WifiCustomization:bool/config_wifiDefaultCoexAlgorithmEnabled": true,
-        "com.android.wifi.resources/WifiCustomization:bool/config_wifiDisableFirmwareRoamingInIdleMode": true,
-        "com.android.wifi.resources/WifiCustomization:bool/config_wifiDriverSupportedNl80211RegChangedEvent": true,
-        "com.android.wifi.resources/WifiCustomization:bool/config_wifiDtimMultiplierConfigEnabled": true,
-        "com.android.wifi.resources/WifiCustomization:bool/config_wifiEnablePartialInitialScan": true,
-        "com.android.wifi.resources/WifiCustomization:bool/config_wifiEnableStaDfsChannelForPeerNetwork": true,
-        "com.android.wifi.resources/WifiCustomization:bool/config_wifiEnableStaIndoorChannelForPeerNetwork": false,
-        "com.android.wifi.resources/WifiCustomization:bool/config_wifiFrameworkSoftApDisableBridgedModeShutdownIdleInstanceWhenCharging": true,
-        "com.android.wifi.resources/WifiCustomization:bool/config_wifiLinkLayerAllRadiosStatsAggregationEnabled": true,
-        "com.android.wifi.resources/WifiCustomization:bool/config_wifiMinConfirmationDurationSendNetworkScoreEnabled": true,
-        "com.android.wifi.resources/WifiCustomization:bool/config_wifiMultiStaLocalOnlyConcurrencyEnabled": true,
-        "com.android.wifi.resources/WifiCustomization:bool/config_wifiMultiStaNetworkSwitchingMakeBeforeBreakEnabled": true,
-        "com.android.wifi.resources/WifiCustomization:bool/config_wifiSaeH2eSupported": true,
-        "com.android.wifi.resources/WifiCustomization:bool/config_wifiSaeUpgradeEnabled": true,
-        "com.android.wifi.resources/WifiCustomization:bool/config_wifiSaeUpgradeOffloadEnabled": true,
-        "com.android.wifi.resources/WifiCustomization:bool/config_wifiSoftap6ghzSupported": true,
-        "com.android.wifi.resources/WifiCustomization:bool/config_wifiSoftapIeee80211axSupported": true,
-        "com.android.wifi.resources/WifiCustomization:bool/config_wifiStaWithBridgedSoftApConcurrencySupported": true,
-        "com.android.wifi.resources/WifiCustomization:bool/config_wifiUpdateCountryCodeFromScanResultGeneric": true,
-        "com.android.wifi.resources/WifiCustomization:bool/config_wifiUpdateCountryCodeFromScanResultSetupWizard": true,
-        "com.android.wifi.resources/WifiCustomization:bool/config_wifiUseHalApiToDisableFwRoaming": true,
-        "com.android.wifi.resources/WifiCustomization:bool/config_wifiWaitForDestroyedListeners": true,
-        "com.android.wifi.resources/WifiCustomization:bool/config_wifi_ap_mac_randomization_supported": true,
-        "com.android.wifi.resources/WifiCustomization:bool/config_wifi_background_scan_support": true,
-        "com.android.wifi.resources/WifiCustomization:bool/config_wifi_connected_mac_randomization_supported": true,
-        "com.android.wifi.resources/WifiCustomization:bool/config_wifi_diagnostics_bugreport_enabled": true,
-        "com.android.wifi.resources/WifiCustomization:bool/config_wifi_fast_bss_transition_enabled": true,
-        "com.android.wifi.resources/WifiCustomization:bool/config_wifi_link_probing_supported": true,
-        "com.android.wifi.resources/WifiCustomization:bool/config_wifi_p2p_mac_randomization_supported": true,
-        "com.android.wifi.resources/WifiCustomization:bool/config_wifi_revert_country_code_on_cellular_loss": false,
-        "com.android.wifi.resources/WifiCustomization:bool/config_wifi_softap_acs_supported": true,
-        "com.android.wifi.resources/WifiCustomization:bool/config_wifi_softap_ieee80211ac_supported": true,
-        "com.android.wifi.resources/WifiCustomization:bool/config_wifi_softap_sae_supported": true,
-        "com.android.wifi.resources/WifiCustomization:bool/config_wifi_subsystem_restart_bugreport_enabled": false,
-        "com.android.wifi.resources/WifiCustomization:bool/config_wifi_turn_off_during_emergency_call": true,
-        "com.android.wifi.resources/WifiCustomization:integer/config_wifiHardwareSoftapMaxClientCount": 32,
-        "com.android.wifi.resources/WifiCustomization:integer/config_wifiInitialPartialScanMaxNewChannelsPerNetwork": 3,
-        "com.android.wifi.resources/WifiCustomization:integer/config_wifiMaxNativeFailureSelfRecoveryPerHour": 10,
-        "com.android.wifi.resources/WifiCustomization:integer/config_wifiVerboseLoggingAlwaysOnLevel": 1,
-        "com.android.wifi.resources/WifiCustomization:integer/config_wifi_framework_recovery_timeout_delay": 3000,
-        "com.android.wifi.resources/WifiCustomization:integer/config_wifi_framework_wifi_score_bad_rssi_threshold_24GHz": -83,
-        "com.android.wifi.resources/WifiCustomization:integer/config_wifi_framework_wifi_score_bad_rssi_threshold_5GHz": -80,
-        "com.android.wifi.resources/WifiCustomization:integer/config_wifi_framework_wifi_score_entry_rssi_threshold_24GHz": -80,
-        "com.android.wifi.resources/WifiCustomization:integer/config_wifi_framework_wifi_score_entry_rssi_threshold_5GHz": -77,
-        "com.android.wifi.resources/WifiCustomization:string/config_wifi_tcp_buffers": {},
-        "com.android.wifi.resources/WifiCustomization:string/wifi_tether_configure_ssid_default": {}
-      }
-    },
-    "vendor": {
-      "_type": "Map",
-      "data": {
-        "com.android.devicediagnostics:bool/config_hspa_data_distinguishable|mcc440-mnc20": false,
-        "com.android.emergency:bool/config_hspa_data_distinguishable|mcc440-mnc20": false,
-        "com.android.providers.settings:string/def_satellite_mode_radios": {},
-        "com.android.providers.settings:string/def_satellite_mode_radios|en-rXA": {},
-        "com.android.providers.settings:string/def_satellite_mode_radios|en-rXA-neuter": {},
-        "com.android.providers.settings:string/def_satellite_mode_radios|en-rXA-feminine": {},
-        "com.android.providers.settings:string/def_satellite_mode_radios|en-rXA-masculine": {},
-        "com.android.providers.settings:string/def_satellite_mode_radios|ar-rXB": {},
-        "com.android.providers.settings:string/def_satellite_mode_radios|ar-rXB-neuter": {},
-        "com.android.providers.settings:string/def_satellite_mode_radios|ar-rXB-feminine": {},
-        "com.android.providers.settings:string/def_satellite_mode_radios|ar-rXB-masculine": {},
-        "com.android.settings:bool/config_hspa_data_distinguishable|mcc440-mnc20": false,
-        "com.android.settings:bool/config_network_selection_list_aggregation_enabled": true,
-        "com.android.settings:bool/config_show_connectivity_helper_call_quality": true,
-        "com.android.settings:bool/config_show_connectivity_helper_d2d": true,
-        "com.android.settings:bool/config_show_mobile_plan": false,
-        "com.android.settings:bool/config_show_smooth_display": true,
-        "com.android.settings:bool/config_vibration_supports_multiple_intensities": true,
-        "com.android.settings:dimen/udfps_lottie_translate_y": "-500dp",
-        "com.android.settings:integer/config_vibration_supported_intensity_levels": 3,
-        "com.android.storagemanager:bool/config_hspa_data_distinguishable|mcc440-mnc20": false,
-        "com.android.systemui:integer-array/config_doze_brightness_sensor_to_scrim_opacity": [
-          -1,
-          0,
-          0,
-          0,
-          0
-        ],
-        "com.android.systemui:integer-array/config_face_auth_props": [
-          672,
-          100,
-          48
-        ],
-        "com.android.systemui:bool/config_enableDisplayCutoutProtection": true,
-        "com.android.systemui:bool/config_hspa_data_distinguishable|mcc440-mnc20": false,
-        "com.android.systemui:bool/config_useBackGestureML": false,
-        "com.android.systemui:bool/config_useDeadZone": false,
-        "com.android.systemui:bool/doze_display_state_supported": true,
-        "com.android.systemui:bool/doze_suspend_display_state_supported": false,
-        "com.android.systemui:color/shade_scrim_background_dark": "#ff010101",
-        "com.android.systemui:dimen/bottom_sheet_corner_radius": "52dp",
-        "com.android.systemui:dimen/keyguard_carrier_text_margin": "70px",
-        "com.android.systemui:dimen/lock_icon_padding": "58px",
-        "com.android.systemui:dimen/multi_user_switch_keyguard_margin": "40px",
-        "com.android.systemui:dimen/pixel_pitch": 52.28,
-        "com.android.systemui:dimen/status_bar_padding_top": "1dp",
-        "com.android.systemui:dimen/system_icons_super_container_avatarless_margin_end": "56px",
-        "com.android.systemui:integer/config_lockIconLongPress": 100,
-        "com.android.systemui:string/config_cameraProtectionExcludedPackages": {},
-        "com.android.systemui:string/config_frontBuiltInDisplayCutoutProtection": {},
-        "com.android.systemui:string/config_protectedCameraId": {},
-        "com.android.systemui:string/config_rounded_mask": {},
-        "com.android.systemui:string/doze_brightness_sensor_type": {},
-        "com.android.phone:string-array/config_countries_dynamic_routing_emergency_enabled": [
-          {},
-          {},
-          {},
-          {},
-          {},
-          {},
-          {},
-          {},
-          {},
-          {}
-        ],
-        "com.android.phone:string-array/config_dynamic_routing_emergency_numbers": [
-          {},
-          {},
-          {},
-          {},
-          {},
-          {},
-          {},
-          {},
-          {},
-          {},
-          {},
-          {},
-          {},
-          {},
-          {},
-          {}
-        ],
-        "com.android.phone:bool/config_enabled_lte": true,
-        "com.android.phone:bool/config_support_rtt": true,
-        "com.android.phone:bool/config_turn_off_non_emergency_nb_iot_ntn_satellite_for_emergency_call": false,
-        "com.android.phone:bool/dynamic_routing_emergency_enabled": true,
-        "com.android.phone:string/config_domain_selection_service_component_name": {},
-        "com.android.phone:string/config_gba_package": {},
-        "com.android.phone:string/config_ims_mmtel_package": {},
-        "com.android.phone:string/config_ims_mmtel_package|en-rXA": {},
-        "com.android.phone:string/config_ims_mmtel_package|en-rXA-neuter": {},
-        "com.android.phone:string/config_ims_mmtel_package|en-rXA-feminine": {},
-        "com.android.phone:string/config_ims_mmtel_package|en-rXA-masculine": {},
-        "com.android.phone:string/config_ims_mmtel_package|ar-rXB": {},
-        "com.android.phone:string/config_ims_mmtel_package|ar-rXB-neuter": {},
-        "com.android.phone:string/config_ims_mmtel_package|ar-rXB-feminine": {},
-        "com.android.phone:string/config_ims_mmtel_package|ar-rXB-masculine": {},
-        "com.android.phone:string/config_ims_rcs_package": {},
-        "com.android.phone:string/config_ims_rcs_package|en-rXA": {},
-        "com.android.phone:string/config_ims_rcs_package|en-rXA-neuter": {},
-        "com.android.phone:string/config_ims_rcs_package|en-rXA-feminine": {},
-        "com.android.phone:string/config_ims_rcs_package|en-rXA-masculine": {},
-        "com.android.phone:string/config_ims_rcs_package|ar-rXB": {},
-        "com.android.phone:string/config_ims_rcs_package|ar-rXB-neuter": {},
-        "com.android.phone:string/config_ims_rcs_package|ar-rXB-feminine": {},
-        "com.android.phone:string/config_ims_rcs_package|ar-rXB-masculine": {},
-        "com.android.phone:string/platform_carrier_config_package": {},
-        "com.android.providers.telephony:string/apn_source_service": {},
-        "com.android.traceur:bool/config_hspa_data_distinguishable|mcc440-mnc20": false,
-        "android:integer-array/config_ambientBrighteningThresholds": [
-          5186,
-          4333,
-          3666,
-          2999,
-          2759,
-          2519,
-          2279,
-          2039,
-          1799,
-          799,
-          527,
-          499,
-          470,
-          517,
-          565,
-          612,
-          660,
-          708,
-          742,
-          636,
-          582,
-          549,
-          369,
-          294,
-          269,
-          220,
-          220
-        ],
-        "android:integer-array/config_ambientDarkeningThresholds": [
-          525,
-          683,
-          666,
-          650,
-          640,
-          630,
-          620,
-          610,
-          600,
-          500,
-          500,
-          440,
-          385,
-          382,
-          379,
-          376,
-          373,
-          371,
-          367,
-          387,
-          397,
-          403,
-          380,
-          345,
-          333,
-          283,
-          283
-        ],
-        "android:integer-array/config_ambientThresholdLevels": [
-          2,
-          3,
-          4,
-          5,
-          6,
-          7,
-          8,
-          9,
-          10,
-          20,
-          30,
-          40,
-          50,
-          60,
-          70,
-          80,
-          90,
-          100,
-          200,
-          300,
-          400,
-          500,
-          1000,
-          2000,
-          3000,
-          4000
-        ],
-        "android:array/config_autoBrightnessDisplayValuesNits": [
-          5.13905,
-          9.96202,
-          18.34823,
-          21.55068,
-          24.01678,
-          32.5,
-          46,
-          53.26923,
-          54.61538,
-          58.11538,
-          62.1394,
-          67.13133,
-          79.67614,
-          98.04727,
-          125.1222,
-          161.68752,
-          208.48856,
-          264.82214,
-          328.58694,
-          627.43152,
-          826.85846,
-          867.85583,
-          1041.39661,
-          1227.52637,
-          1331.28931,
-          1428.42114,
-          1575.78796,
-          1703.97302,
-          1811.65149,
-          1897.08228,
-          1958.15735,
-          1992.43335,
-          2050
-        ],
-        "android:integer-array/config_autoBrightnessLevels": [
-          1,
-          2,
-          3,
-          4,
-          8,
-          12,
-          15,
-          20,
-          33,
-          55,
-          90,
-          148,
-          245,
-          403,
-          665,
-          1097,
-          1808,
-          3000,
-          6000,
-          9000,
-          10000,
-          14000,
-          20000,
-          25000,
-          31000,
-          41000,
-          51000,
-          61000,
-          71000,
-          81000,
-          91000,
-          100000
-        ],
-        "android:integer-array/config_availableColorModes": [
-          0,
-          2,
-          3
-        ],
-        "android:string-array/config_defaultPinnerServiceFiles": [
-          {},
-          {},
-          {},
-          {},
-          {},
-          {}
-        ],
-        "android:integer-array/config_mappedColorModes": [
-          0,
-          3,
-          3,
-          3
-        ],
-        "android:string-array/config_optionalIpSecAlgorithms": [
-          {},
-          {}
-        ],
-        "android:integer-array/config_screenBrighteningThresholds": [
-          100,
-          100,
-          40,
-          10
-        ],
-        "android:integer-array/config_screenDarkeningThresholds": [
-          200,
-          200,
-          200,
-          200
-        ],
-        "android:array/config_screenThresholdLevels": [
-          0.5,
-          0.6,
-          0.9
-        ],
-        "android:string-array/config_smallAreaDetectionAllowlist": [
-          {},
-          {},
-          {},
-          {},
-          {},
-          {},
-          {},
-          {},
-          {}
-        ],
-        "android:string-array/config_telephonyEuiccDeviceCapabilities": [
-          {},
-          {},
-          {},
-          {},
-          {},
-          {}
-        ],
-        "android:string-array/config_tether_usb_regexs": [
-          {},
-          {}
-        ],
-        "android:string-array/config_tether_wifi_regexs": [
-          {},
-          {}
-        ],
-        "android:integer-array/non_removable_euicc_slots": [
-          0
-        ],
-        "android:bool/allow_clear_initial_attach_data_profile": true,
-        "android:bool/config_GoogleCamera_needs_seinfo_for_access_to_accelerators": true,
-        "android:bool/config_Google_apps_can_have_special_access_to_accelerators": true,
-        "android:bool/config_allow_ussd_over_ims": true,
-        "android:bool/config_animateScreenLights": false,
-        "android:bool/config_automatic_brightness_available": true,
-        "android:bool/config_battery_percentage_setting_available": true,
-        "android:bool/config_cbrs_supported": true,
-        "android:bool/config_device_volte_available": true,
-        "android:bool/config_device_vt_available": true,
-        "android:bool/config_device_wfc_ims_available": true,
-        "android:bool/config_dozeAlwaysOnDisplayAvailable": true,
-        "android:bool/config_dozeAlwaysOnEnabled": false,
-        "android:bool/config_dozePulsePickup": true,
-        "android:bool/config_dropboxmanager_persistent_logging_enabled": true,
-        "android:bool/config_enableHapticTextHandle": true,
-        "android:bool/config_enableMultiUserUI": true,
-        "android:bool/config_enableNewAutoSelectNetworkUI": true,
-        "android:bool/config_faceAuthDismissesKeyguard": false,
-        "android:bool/config_fillMainBuiltInDisplayCutout": true,
-        "android:bool/config_hotswapCapable": true,
-        "android:bool/config_powerDecoupleAutoSuspendModeFromDisplay": true,
-        "android:bool/config_powerDecoupleInteractiveModeFromDisplay": true,
-        "android:bool/config_safe_sound_dosage_enabled": true,
-        "android:bool/config_satellite_should_notify_availability": false,
-        "android:bool/config_setColorTransformAccelerated": true,
-        "android:bool/config_showNavigationBar": true,
-        "android:bool/config_supportGloveMode": true,
-        "android:bool/config_suspendWhenScreenOffDueToProximity": true,
-        "android:bool/config_telephony5gNonStandalone": true,
-        "android:bool/config_telephony5gStandalone": true,
-        "android:bool/config_ui_enableFadingMarquee": false,
-        "android:bool/config_unplugTurnsOnScreen": true,
-        "android:bool/config_usbPortSecuritySupported": true,
-        "android:bool/config_useDevInputEventForAudioJack": true,
-        "android:bool/config_variableRefreshRateTypingSupported": false,
-        "android:bool/config_wifi_dual_band_support": true,
-        "android:bool/config_wifi_softap_ieee80211ac_supported": true,
-        "android:bool/config_wlan_data_service_conn_persistence_on_restart": false,
-        "android:bool/config_zramWriteback": true,
-        "android:bool/skip_restoring_network_selection": true,
-        "android:dimen/config_hapticChannelMaxVibrationAmplitude": 0.335,
-        "android:dimen/config_screenBrightnessSettingDefaultFloat": 0.06745,
-        "android:dimen/config_screenBrightnessSettingMaximumFloat": 1,
-        "android:dimen/config_screenBrightnessSettingMinimumFloat": 0,
-        "android:dimen/quick_qs_offset_height": "171px",
-        "android:dimen/quick_qs_total_height": "177dp",
-        "android:dimen/rounded_corner_content_padding": "70px",
-        "android:dimen/rounded_corner_radius": "153px",
-        "android:dimen/rounded_corner_radius_bottom": "153px",
-        "android:dimen/rounded_corner_radius_bottom_adjustment": "4px",
-        "android:dimen/rounded_corner_radius_top": "153px",
-        "android:dimen/rounded_corner_radius_top_adjustment": "5px",
-        "android:dimen/status_bar_height_landscape": "24dp",
-        "android:dimen/status_bar_height_portrait": "66dp",
-        "android:fraction/config_autoBrightnessAdjustmentMaxGamma": "104.99878%",
-        "android:fraction/config_prescaleAbsoluteVolume_index1": "100%",
-        "android:fraction/config_prescaleAbsoluteVolume_index2": "100%",
-        "android:fraction/config_prescaleAbsoluteVolume_index3": "100%",
-        "android:integer/config_accessibilityColorMode": 2,
-        "android:integer/config_autoBrightnessBrighteningLightDebounce": 1000,
-        "android:integer/config_autoBrightnessDarkeningLightDebounce": 2000,
-        "android:integer/config_customizedMaxCachedProcesses": 1024,
-        "android:integer/config_datagram_wait_for_connected_state_timeout_millis": 180000,
-        "android:integer/config_defaultAlarmVibrationIntensity": 3,
-        "android:integer/config_defaultHapticFeedbackIntensity": 3,
-        "android:integer/config_defaultMediaVibrationIntensity": 3,
-        "android:integer/config_defaultNotificationVibrationIntensity": 3,
-        "android:integer/config_defaultPeakRefreshRate": 120,
-        "android:integer/config_defaultRefreshRate": 0,
-        "android:integer/config_defaultRingVibrationIntensity": 3,
-        "android:integer/config_delay_for_ims_dereg_millis": 3000,
-        "android:integer/config_multiuserMaxRunningUsers": 14,
-        "android:integer/config_multiuserMaximumUsers": 32,
-        "android:integer/config_nightDisplayColorTemperatureDefault": 4000,
-        "android:integer/config_num_physical_slots": 2,
-        "android:integer/config_pinnerHomePinBytes": 6291456,
-        "android:integer/config_reduceBrightColorsStrengthDefault": 35,
-        "android:integer/config_reduceBrightColorsStrengthMax": 50,
-        "android:integer/config_reduceBrightColorsStrengthMin": 25,
-        "android:integer/config_satellite_demo_mode_nb_iot_inactivity_timeout_millis": 2147483647,
-        "android:integer/config_satellite_nb_iot_inactivity_timeout_millis": 2147483647,
-        "android:integer/config_screenBrightnessDim": 6,
-        "android:integer/config_screenBrightnessDoze": 34,
-        "android:integer/config_shutdownBatteryTemperature": 600,
-        "android:integer/config_stableDeviceDisplayHeight": 2992,
-        "android:integer/config_stableDeviceDisplayWidth": 1344,
-        "android:string/config_displayLightSensorType": {},
-        "android:string/config_displayLightSensorType|en-rXA": {},
-        "android:string/config_displayLightSensorType|en-rXA-neuter": {},
-        "android:string/config_displayLightSensorType|en-rXA-feminine": {},
-        "android:string/config_displayLightSensorType|en-rXA-masculine": {},
-        "android:string/config_displayLightSensorType|ar-rXB": {},
-        "android:string/config_displayLightSensorType|ar-rXB-neuter": {},
-        "android:string/config_displayLightSensorType|ar-rXB-feminine": {},
-        "android:string/config_displayLightSensorType|ar-rXB-masculine": {},
-        "android:string/config_dozeComponent": {},
-        "android:string/config_dozeTapSensorType": {},
-        "android:string/config_dozeUdfpsLongPressSensorType": {},
-        "android:string/config_gnssPsdsType": {},
-        "android:string/config_gnssPsdsType|en-rXA": {},
-        "android:string/config_gnssPsdsType|en-rXA-neuter": {},
-        "android:string/config_gnssPsdsType|en-rXA-feminine": {},
-        "android:string/config_gnssPsdsType|en-rXA-masculine": {},
-        "android:string/config_gnssPsdsType|ar-rXB": {},
-        "android:string/config_gnssPsdsType|ar-rXB-neuter": {},
-        "android:string/config_gnssPsdsType|ar-rXB-feminine": {},
-        "android:string/config_gnssPsdsType|ar-rXB-masculine": {},
-        "android:string/config_mainBuiltInDisplayCutout": {},
-        "android:string/config_mainBuiltInDisplayCutoutRectApproximation": {},
-        "android:string/config_mainDisplayShape": {},
-        "android:string/config_mainDisplayShape|en-rXA": {},
-        "android:string/config_mainDisplayShape|en-rXA-neuter": {},
-        "android:string/config_mainDisplayShape|en-rXA-feminine": {},
-        "android:string/config_mainDisplayShape|en-rXA-masculine": {},
-        "android:string/config_mainDisplayShape|ar-rXB": {},
-        "android:string/config_mainDisplayShape|ar-rXB-neuter": {},
-        "android:string/config_mainDisplayShape|ar-rXB-feminine": {},
-        "android:string/config_mainDisplayShape|ar-rXB-masculine": {},
-        "android:string/config_mms_user_agent": {},
-        "android:string/config_mms_user_agent_profile_url": {},
-        "android:string/config_quickPickupSensorType": {},
-        "android:string/config_radio_access_family": {},
-        "android:string/config_systemTelephonyPackage": {},
-        "android:string/config_wlan_data_service_package": {},
-        "android:string/config_wlan_data_service_package|en-rXA": {},
-        "android:string/config_wlan_data_service_package|en-rXA-neuter": {},
-        "android:string/config_wlan_data_service_package|en-rXA-feminine": {},
-        "android:string/config_wlan_data_service_package|en-rXA-masculine": {},
-        "android:string/config_wlan_data_service_package|ar-rXB": {},
-        "android:string/config_wlan_data_service_package|ar-rXB-neuter": {},
-        "android:string/config_wlan_data_service_package|ar-rXB-feminine": {},
-        "android:string/config_wlan_data_service_package|ar-rXB-masculine": {},
-        "android:string/config_wlan_network_service_package": {},
-        "android:string/config_wlan_network_service_package|en-rXA": {},
-        "android:string/config_wlan_network_service_package|en-rXA-neuter": {},
-        "android:string/config_wlan_network_service_package|en-rXA-feminine": {},
-        "android:string/config_wlan_network_service_package|en-rXA-masculine": {},
-        "android:string/config_wlan_network_service_package|ar-rXB": {},
-        "android:string/config_wlan_network_service_package|ar-rXB-neuter": {},
-        "android:string/config_wlan_network_service_package|ar-rXB-feminine": {},
-        "android:string/config_wlan_network_service_package|ar-rXB-masculine": {}
+        "android:string/transparent_navigation_bar_title": {}
       }
     }
   },
@@ -17763,25 +17209,6 @@
           "DEVICE"
         ]
       },
-      "BatteryStatsViewer__komodo__auto_generated_rro_vendor": {
-        "class": [
-          "APPS"
-        ],
-        "installed": [
-          "out/target/product/komodo/vendor/overlay/BatteryStatsViewer__komodo__auto_generated_rro_vendor.apk"
-        ],
-        "make_generated_module_info": "true",
-        "module_name": "BatteryStatsViewer__komodo__auto_generated_rro_vendor",
-        "path": [
-          "frameworks/base/core/tests/batterystatstests/BatteryStatsViewer"
-        ],
-        "supported_variants": [
-          "DEVICE"
-        ],
-        "system_shared_libs": [
-          "none"
-        ]
-      },
       "BatteryWaster": {
         "class": [
           "APPS"
@@ -24601,25 +24028,6 @@
           "tests"
         ]
       },
-      "CarDeveloperOptions__komodo__auto_generated_rro_vendor": {
-        "class": [
-          "APPS"
-        ],
-        "installed": [
-          "out/target/product/komodo/vendor/overlay/CarDeveloperOptions__komodo__auto_generated_rro_vendor.apk"
-        ],
-        "make_generated_module_info": "true",
-        "module_name": "CarDeveloperOptions__komodo__auto_generated_rro_vendor",
-        "path": [
-          "packages/services/Car/packages/CarDeveloperOptions"
-        ],
-        "supported_variants": [
-          "DEVICE"
-        ],
-        "system_shared_libs": [
-          "none"
-        ]
-      },
       "CarDialerApp": {
         "class": [
           "APPS"
@@ -24701,25 +24109,6 @@
         ],
         "tags": [
           "tests"
-        ]
-      },
-      "CarDistantDisplaySystemUI__komodo__auto_generated_rro_vendor": {
-        "class": [
-          "APPS"
-        ],
-        "installed": [
-          "out/target/product/komodo/vendor/overlay/CarDistantDisplaySystemUI__komodo__auto_generated_rro_vendor.apk"
-        ],
-        "make_generated_module_info": "true",
-        "module_name": "CarDistantDisplaySystemUI__komodo__auto_generated_rro_vendor",
-        "path": [
-          "packages/services/Car/car_product/distant_display/apps/CarDistantDisplaySystemUI"
-        ],
-        "supported_variants": [
-          "DEVICE"
-        ],
-        "system_shared_libs": [
-          "none"
         ]
       },
       "CarDockLib": {
@@ -27416,25 +26805,6 @@
           "DEVICE"
         ]
       },
-      "CarSettingsAppForMultivalentTesting__komodo__auto_generated_rro_vendor": {
-        "class": [
-          "APPS"
-        ],
-        "installed": [
-          "out/target/product/komodo/vendor/overlay/CarSettingsAppForMultivalentTesting__komodo__auto_generated_rro_vendor.apk"
-        ],
-        "make_generated_module_info": "true",
-        "module_name": "CarSettingsAppForMultivalentTesting__komodo__auto_generated_rro_vendor",
-        "path": [
-          "packages/apps/Car/Settings"
-        ],
-        "supported_variants": [
-          "DEVICE"
-        ],
-        "system_shared_libs": [
-          "none"
-        ]
-      },
       "CarSettingsAppForTesting": {
         "class": [
           "APPS"
@@ -27448,25 +26818,6 @@
         ],
         "supported_variants": [
           "DEVICE"
-        ]
-      },
-      "CarSettingsAppForTesting__komodo__auto_generated_rro_vendor": {
-        "class": [
-          "APPS"
-        ],
-        "installed": [
-          "out/target/product/komodo/vendor/overlay/CarSettingsAppForTesting__komodo__auto_generated_rro_vendor.apk"
-        ],
-        "make_generated_module_info": "true",
-        "module_name": "CarSettingsAppForTesting__komodo__auto_generated_rro_vendor",
-        "path": [
-          "packages/apps/Car/Settings"
-        ],
-        "supported_variants": [
-          "DEVICE"
-        ],
-        "system_shared_libs": [
-          "none"
         ]
       },
       "CarSettingsDevicelessRoboTests": {
@@ -27576,25 +26927,6 @@
         "module_name": "CarSettingsProviderConfigRRO",
         "path": [
           "packages/services/Car/car_product/rro/overlay-config/SettingsProviderRRO"
-        ],
-        "supported_variants": [
-          "DEVICE"
-        ],
-        "system_shared_libs": [
-          "none"
-        ]
-      },
-      "CarSettings__komodo__auto_generated_rro_vendor": {
-        "class": [
-          "APPS"
-        ],
-        "installed": [
-          "out/target/product/komodo/vendor/overlay/CarSettings__komodo__auto_generated_rro_vendor.apk"
-        ],
-        "make_generated_module_info": "true",
-        "module_name": "CarSettings__komodo__auto_generated_rro_vendor",
-        "path": [
-          "packages/apps/Car/Settings"
         ],
         "supported_variants": [
           "DEVICE"
@@ -28087,25 +27419,6 @@
           "DEVICE"
         ]
       },
-      "CarSystemUIRobo-stub__komodo__auto_generated_rro_vendor": {
-        "class": [
-          "APPS"
-        ],
-        "installed": [
-          "out/target/product/komodo/vendor/overlay/CarSystemUIRobo-stub__komodo__auto_generated_rro_vendor.apk"
-        ],
-        "make_generated_module_info": "true",
-        "module_name": "CarSystemUIRobo-stub__komodo__auto_generated_rro_vendor",
-        "path": [
-          "packages/apps/Car/SystemUI"
-        ],
-        "supported_variants": [
-          "DEVICE"
-        ],
-        "system_shared_libs": [
-          "none"
-        ]
-      },
       "CarSystemUIRoboTests": {
         "class": [
           "JAVA_LIBRARIES"
@@ -28238,25 +27551,6 @@
         ],
         "tags": [
           "tests"
-        ]
-      },
-      "CarSystemUI__komodo__auto_generated_rro_vendor": {
-        "class": [
-          "APPS"
-        ],
-        "installed": [
-          "out/target/product/komodo/vendor/overlay/CarSystemUI__komodo__auto_generated_rro_vendor.apk"
-        ],
-        "make_generated_module_info": "true",
-        "module_name": "CarSystemUI__komodo__auto_generated_rro_vendor",
-        "path": [
-          "packages/apps/Car/SystemUI"
-        ],
-        "supported_variants": [
-          "DEVICE"
-        ],
-        "system_shared_libs": [
-          "none"
         ]
       },
       "CarTelecommConfigRRO": {
@@ -28774,25 +28068,6 @@
         ],
         "supported_variants": [
           "DEVICE"
-        ]
-      },
-      "CarUiPortraitSystemUI__komodo__auto_generated_rro_vendor": {
-        "class": [
-          "APPS"
-        ],
-        "installed": [
-          "out/target/product/komodo/vendor/overlay/CarUiPortraitSystemUI__komodo__auto_generated_rro_vendor.apk"
-        ],
-        "make_generated_module_info": "true",
-        "module_name": "CarUiPortraitSystemUI__komodo__auto_generated_rro_vendor",
-        "path": [
-          "packages/services/Car/car_product/car_ui_portrait/apps/CarUiPortraitSystemUI"
-        ],
-        "supported_variants": [
-          "DEVICE"
-        ],
-        "system_shared_libs": [
-          "none"
         ]
       },
       "CarUpdatableDewdRRO": {
@@ -30467,25 +29742,6 @@
           "tests"
         ]
       },
-      "ConnectivityOverlay": {
-        "class": [
-          "ETC"
-        ],
-        "installed": [
-          "out/target/product/komodo/product/overlay/ConnectivityOverlay.apk"
-        ],
-        "make_generated_module_info": "true",
-        "module_name": "ConnectivityOverlay",
-        "path": [
-          "device/google/zumapro/rro_overlays/ConnectivityOverlay"
-        ],
-        "supported_variants": [
-          "DEVICE"
-        ],
-        "system_shared_libs": [
-          "none"
-        ]
-      },
       "ConnectivityOverlayCuttleFish": {
         "class": [
           "ETC"
@@ -30516,82 +29772,6 @@
         "module_name": "ConnectivityOverlayCuttleFishGoogle",
         "path": [
           "device/google/cuttlefish/shared/auto/rro_overlay/ConnectivityOverlay"
-        ],
-        "supported_variants": [
-          "DEVICE"
-        ],
-        "system_shared_libs": [
-          "none"
-        ]
-      },
-      "ConnectivityResourcesOverlayCaimito": {
-        "class": [
-          "ETC"
-        ],
-        "installed": [
-          "out/target/product/komodo/product/overlay/ConnectivityResourcesOverlayCaimito.apk"
-        ],
-        "make_generated_module_info": "true",
-        "module_name": "ConnectivityResourcesOverlayCaimito",
-        "path": [
-          "device/google/caimito/rro_overlays/ConnectivityResourcesOverlayCaimito"
-        ],
-        "supported_variants": [
-          "DEVICE"
-        ],
-        "system_shared_libs": [
-          "none"
-        ]
-      },
-      "ConnectivityResourcesOverlayCaimitoOverride": {
-        "class": [
-          "ETC"
-        ],
-        "installed": [
-          "out/target/product/komodo/product/overlay/ConnectivityResourcesOverlayCaimitoOverride.apk"
-        ],
-        "make_generated_module_info": "true",
-        "module_name": "ConnectivityResourcesOverlayCaimitoOverride",
-        "path": [
-          "device/google/caimito/rro_overlays/ConnectivityResourcesOverlayCaimito"
-        ],
-        "supported_variants": [
-          "DEVICE"
-        ],
-        "system_shared_libs": [
-          "none"
-        ]
-      },
-      "ConnectivityResourcesOverlayComet": {
-        "class": [
-          "ETC"
-        ],
-        "installed": [
-          "out/target/product/komodo/product/overlay/ConnectivityResourcesOverlayComet.apk"
-        ],
-        "make_generated_module_info": "true",
-        "module_name": "ConnectivityResourcesOverlayComet",
-        "path": [
-          "device/google/comet/rro_overlays/ConnectivityResourcesOverlayComet"
-        ],
-        "supported_variants": [
-          "DEVICE"
-        ],
-        "system_shared_libs": [
-          "none"
-        ]
-      },
-      "ConnectivityResourcesOverlayCometOverride": {
-        "class": [
-          "ETC"
-        ],
-        "installed": [
-          "out/target/product/komodo/product/overlay/ConnectivityResourcesOverlayCometOverride.apk"
-        ],
-        "make_generated_module_info": "true",
-        "module_name": "ConnectivityResourcesOverlayCometOverride",
-        "path": [
-          "device/google/comet/rro_overlays/ConnectivityResourcesOverlayComet"
         ],
         "supported_variants": [
           "DEVICE"
@@ -31173,25 +30353,6 @@
         ],
         "supported_variants": [
           "DEVICE"
-        ]
-      },
-      "CredentialManagerRobo__komodo__auto_generated_rro_vendor": {
-        "class": [
-          "APPS"
-        ],
-        "installed": [
-          "out/target/product/komodo/vendor/overlay/CredentialManagerRobo__komodo__auto_generated_rro_vendor.apk"
-        ],
-        "make_generated_module_info": "true",
-        "module_name": "CredentialManagerRobo__komodo__auto_generated_rro_vendor",
-        "path": [
-          "frameworks/base/packages/CredentialManager/tests/robotests"
-        ],
-        "supported_variants": [
-          "DEVICE"
-        ],
-        "system_shared_libs": [
-          "none"
         ]
       },
       "CredentialManagerScreenshotTest": {
@@ -83509,25 +82670,6 @@
           "tests"
         ]
       },
-      "DeviceDiagnostics__komodo__auto_generated_rro_vendor": {
-        "class": [
-          "APPS"
-        ],
-        "installed": [
-          "out/target/product/komodo/vendor/overlay/DeviceDiagnostics__komodo__auto_generated_rro_vendor.apk"
-        ],
-        "make_generated_module_info": "true",
-        "module_name": "DeviceDiagnostics__komodo__auto_generated_rro_vendor",
-        "path": [
-          "packages/apps/DeviceDiagnostics/app/src/main"
-        ],
-        "supported_variants": [
-          "DEVICE"
-        ],
-        "system_shared_libs": [
-          "none"
-        ]
-      },
       "DeviceHealthChecks": {
         "class": [
           "APPS"
@@ -85325,25 +84467,6 @@
           "DEVICE"
         ]
       },
-      "EmbeddedKitchenSinkApp__komodo__auto_generated_rro_vendor": {
-        "class": [
-          "APPS"
-        ],
-        "installed": [
-          "out/target/product/komodo/vendor/overlay/EmbeddedKitchenSinkApp__komodo__auto_generated_rro_vendor.apk"
-        ],
-        "make_generated_module_info": "true",
-        "module_name": "EmbeddedKitchenSinkApp__komodo__auto_generated_rro_vendor",
-        "path": [
-          "packages/services/Car/tests/EmbeddedKitchenSinkApp"
-        ],
-        "supported_variants": [
-          "DEVICE"
-        ],
-        "system_shared_libs": [
-          "none"
-        ]
-      },
       "EmbmsMiddlewareCtsTestApp": {
         "class": [
           "APPS"
@@ -85520,25 +84643,6 @@
         ],
         "tags": [
           "tests"
-        ]
-      },
-      "EmergencyInfo__komodo__auto_generated_rro_vendor": {
-        "class": [
-          "APPS"
-        ],
-        "installed": [
-          "out/target/product/komodo/vendor/overlay/EmergencyInfo__komodo__auto_generated_rro_vendor.apk"
-        ],
-        "make_generated_module_info": "true",
-        "module_name": "EmergencyInfo__komodo__auto_generated_rro_vendor",
-        "path": [
-          "packages/apps/EmergencyInfo"
-        ],
-        "supported_variants": [
-          "DEVICE"
-        ],
-        "system_shared_libs": [
-          "none"
         ]
       },
       "EmojiCompatTest": {
@@ -85880,25 +84984,6 @@
         ],
         "supported_variants": [
           "HOST"
-        ],
-        "system_shared_libs": [
-          "none"
-        ]
-      },
-      "EuiccSupportPixelOverlay": {
-        "class": [
-          "ETC"
-        ],
-        "installed": [
-          "out/target/product/komodo/product/overlay/EuiccSupportPixelOverlay/EuiccSupportPixelOverlay.apk"
-        ],
-        "make_generated_module_info": "true",
-        "module_name": "EuiccSupportPixelOverlay",
-        "path": [
-          "device/google/zumapro/rro_overlays/EuiccSupportPixelOverlay"
-        ],
-        "supported_variants": [
-          "DEVICE"
         ],
         "system_shared_libs": [
           "none"
@@ -100542,25 +99627,6 @@
           "DEVICE"
         ]
       },
-      "GRilServiceOverlay_CT3": {
-        "class": [
-          "ETC"
-        ],
-        "installed": [
-          "out/target/product/komodo/product/overlay/GRilServiceOverlay_CT3/GRilServiceOverlay_CT3.apk"
-        ],
-        "make_generated_module_info": "true",
-        "module_name": "GRilServiceOverlay_CT3",
-        "path": [
-          "device/google/comet/rro_overlays/GRilServiceOverlay"
-        ],
-        "supported_variants": [
-          "DEVICE"
-        ],
-        "system_shared_libs": [
-          "none"
-        ]
-      },
       "Gallery2": {
         "class": [
           "APPS"
@@ -101055,6 +100121,120 @@
         "module_name": "GoogleCarUiThemePinkBase",
         "path": [
           "packages/services/Car/car_product/app_overlays/car-ui-customizations"
+        ],
+        "supported_variants": [
+          "DEVICE"
+        ],
+        "system_shared_libs": [
+          "none"
+        ]
+      },
+      "GosAkitaOverlay": {
+        "class": [
+          "ETC"
+        ],
+        "installed": [
+          "out/target/product/komodo/product/overlay/GosAkitaOverlay.apk"
+        ],
+        "make_generated_module_info": "true",
+        "module_name": "GosAkitaOverlay",
+        "path": [
+          "device/google/akita/gos-overlays/GosAkitaOverlay"
+        ],
+        "supported_variants": [
+          "DEVICE"
+        ],
+        "system_shared_libs": [
+          "none"
+        ]
+      },
+      "GosOverlay": {
+        "class": [
+          "ETC"
+        ],
+        "installed": [
+          "out/target/product/komodo/product/overlay/GosOverlay.apk"
+        ],
+        "make_generated_module_info": "true",
+        "module_name": "GosOverlay",
+        "path": [
+          "device/google/zumapro/gos-overlays/GosOverlay"
+        ],
+        "supported_variants": [
+          "DEVICE"
+        ],
+        "system_shared_libs": [
+          "none"
+        ]
+      },
+      "GosSettingsOverlay": {
+        "class": [
+          "ETC"
+        ],
+        "installed": [
+          "out/target/product/komodo/product/overlay/GosSettingsOverlay.apk"
+        ],
+        "make_generated_module_info": "true",
+        "module_name": "GosSettingsOverlay",
+        "path": [
+          "device/google/zumapro/gos-overlays/GosSettingsOverlay"
+        ],
+        "supported_variants": [
+          "DEVICE"
+        ],
+        "system_shared_libs": [
+          "none"
+        ]
+      },
+      "GosTangorproOverlay": {
+        "class": [
+          "ETC"
+        ],
+        "installed": [
+          "out/target/product/komodo/product/overlay/GosTangorproOverlay.apk"
+        ],
+        "make_generated_module_info": "true",
+        "module_name": "GosTangorproOverlay",
+        "path": [
+          "device/google/tangorpro/gos-overlays/GosTangorproOverlay"
+        ],
+        "supported_variants": [
+          "DEVICE"
+        ],
+        "system_shared_libs": [
+          "none"
+        ]
+      },
+      "GosTelephonyOverlay": {
+        "class": [
+          "ETC"
+        ],
+        "installed": [
+          "out/target/product/komodo/product/overlay/GosTelephonyOverlay.apk"
+        ],
+        "make_generated_module_info": "true",
+        "module_name": "GosTelephonyOverlay",
+        "path": [
+          "hardware/google/pixel/common/overlay/GosTelephonyOverlay"
+        ],
+        "supported_variants": [
+          "DEVICE"
+        ],
+        "system_shared_libs": [
+          "none"
+        ]
+      },
+      "GosTelephonyProviderOverlay": {
+        "class": [
+          "ETC"
+        ],
+        "installed": [
+          "out/target/product/komodo/product/overlay/GosTelephonyProviderOverlay.apk"
+        ],
+        "make_generated_module_info": "true",
+        "module_name": "GosTelephonyProviderOverlay",
+        "path": [
+          "hardware/google/pixel/common/overlay/GosTelephonyProviderOverlay"
         ],
         "supported_variants": [
           "DEVICE"
@@ -113160,158 +112340,6 @@
         "module_name": "NfcOverlayAkita",
         "path": [
           "device/google/akita/rro_overlays/NfcOverlay"
-        ],
-        "supported_variants": [
-          "DEVICE"
-        ],
-        "system_shared_libs": [
-          "none"
-        ]
-      },
-      "NfcOverlayCaiman": {
-        "class": [
-          "ETC"
-        ],
-        "installed": [
-          "out/target/product/komodo/product/overlay/NfcOverlayCaiman.apk"
-        ],
-        "make_generated_module_info": "true",
-        "module_name": "NfcOverlayCaiman",
-        "path": [
-          "device/google/caimito/caiman/rro_overlays/NfcOverlay"
-        ],
-        "supported_variants": [
-          "DEVICE"
-        ],
-        "system_shared_libs": [
-          "none"
-        ]
-      },
-      "NfcOverlayComet": {
-        "class": [
-          "ETC"
-        ],
-        "installed": [
-          "out/target/product/komodo/product/overlay/NfcOverlayComet.apk"
-        ],
-        "make_generated_module_info": "true",
-        "module_name": "NfcOverlayComet",
-        "path": [
-          "device/google/comet/rro_overlays/NfcOverlay"
-        ],
-        "supported_variants": [
-          "DEVICE"
-        ],
-        "system_shared_libs": [
-          "none"
-        ]
-      },
-      "NfcOverlayHusky": {
-        "class": [
-          "ETC"
-        ],
-        "installed": [
-          "out/target/product/komodo/product/overlay/NfcOverlayHusky.apk"
-        ],
-        "make_generated_module_info": "true",
-        "module_name": "NfcOverlayHusky",
-        "path": [
-          "device/google/shusky/husky/rro_overlays/NfcOverlay"
-        ],
-        "supported_variants": [
-          "DEVICE"
-        ],
-        "system_shared_libs": [
-          "none"
-        ]
-      },
-      "NfcOverlayKomodo": {
-        "class": [
-          "ETC"
-        ],
-        "installed": [
-          "out/target/product/komodo/product/overlay/NfcOverlayKomodo.apk"
-        ],
-        "make_generated_module_info": "true",
-        "module_name": "NfcOverlayKomodo",
-        "path": [
-          "device/google/caimito/komodo/rro_overlays/NfcOverlay"
-        ],
-        "supported_variants": [
-          "DEVICE"
-        ],
-        "system_shared_libs": [
-          "none"
-        ]
-      },
-      "NfcOverlayLynx": {
-        "class": [
-          "ETC"
-        ],
-        "installed": [
-          "out/target/product/komodo/product/overlay/NfcOverlayLynx.apk"
-        ],
-        "make_generated_module_info": "true",
-        "module_name": "NfcOverlayLynx",
-        "path": [
-          "device/google/lynx/rro_overlays/NfcOverlay"
-        ],
-        "supported_variants": [
-          "DEVICE"
-        ],
-        "system_shared_libs": [
-          "none"
-        ]
-      },
-      "NfcOverlayShiba": {
-        "class": [
-          "ETC"
-        ],
-        "installed": [
-          "out/target/product/komodo/product/overlay/NfcOverlayShiba.apk"
-        ],
-        "make_generated_module_info": "true",
-        "module_name": "NfcOverlayShiba",
-        "path": [
-          "device/google/shusky/shiba/rro_overlays/NfcOverlay"
-        ],
-        "supported_variants": [
-          "DEVICE"
-        ],
-        "system_shared_libs": [
-          "none"
-        ]
-      },
-      "NfcOverlayTegu": {
-        "class": [
-          "ETC"
-        ],
-        "installed": [
-          "out/target/product/komodo/product/overlay/NfcOverlayTegu.apk"
-        ],
-        "make_generated_module_info": "true",
-        "module_name": "NfcOverlayTegu",
-        "path": [
-          "device/google/tegu/rro_overlays/NfcOverlay"
-        ],
-        "supported_variants": [
-          "DEVICE"
-        ],
-        "system_shared_libs": [
-          "none"
-        ]
-      },
-      "NfcOverlayTokay": {
-        "class": [
-          "ETC"
-        ],
-        "installed": [
-          "out/target/product/komodo/product/overlay/NfcOverlayTokay.apk"
-        ],
-        "make_generated_module_info": "true",
-        "module_name": "NfcOverlayTokay",
-        "path": [
-          "device/google/caimito/tokay/rro_overlays/NfcOverlay"
         ],
         "supported_variants": [
           "DEVICE"
@@ -128091,25 +127119,6 @@
           "DEVICE"
         ]
       },
-      "ScreenshotTestStub__komodo__auto_generated_rro_vendor": {
-        "class": [
-          "APPS"
-        ],
-        "installed": [
-          "out/target/product/komodo/vendor/overlay/ScreenshotTestStub__komodo__auto_generated_rro_vendor.apk"
-        ],
-        "make_generated_module_info": "true",
-        "module_name": "ScreenshotTestStub__komodo__auto_generated_rro_vendor",
-        "path": [
-          "packages/apps/Settings/tests/screenshot"
-        ],
-        "supported_variants": [
-          "DEVICE"
-        ],
-        "system_shared_libs": [
-          "none"
-        ]
-      },
       "ScriptExecutor": {
         "class": [
           "APPS"
@@ -129996,63 +129005,6 @@
           "none"
         ]
       },
-      "SettingsAkitaOverlay": {
-        "class": [
-          "ETC"
-        ],
-        "installed": [
-          "out/target/product/komodo/product/overlay/SettingsAkitaOverlay.apk"
-        ],
-        "make_generated_module_info": "true",
-        "module_name": "SettingsAkitaOverlay",
-        "path": [
-          "device/google/akita/akita/overlay_packages/SettingsAkitaOverlay"
-        ],
-        "supported_variants": [
-          "DEVICE"
-        ],
-        "system_shared_libs": [
-          "none"
-        ]
-      },
-      "SettingsCaimanOverlay": {
-        "class": [
-          "ETC"
-        ],
-        "installed": [
-          "out/target/product/komodo/product/overlay/SettingsCaimanOverlay.apk"
-        ],
-        "make_generated_module_info": "true",
-        "module_name": "SettingsCaimanOverlay",
-        "path": [
-          "device/google/caimito/caiman/overlay_packages/SettingsCaimanOverlay"
-        ],
-        "supported_variants": [
-          "DEVICE"
-        ],
-        "system_shared_libs": [
-          "none"
-        ]
-      },
-      "SettingsCometOverlay": {
-        "class": [
-          "ETC"
-        ],
-        "installed": [
-          "out/target/product/komodo/product/overlay/SettingsCometOverlay.apk"
-        ],
-        "make_generated_module_info": "true",
-        "module_name": "SettingsCometOverlay",
-        "path": [
-          "device/google/comet/comet/overlay_packages/SettingsCometOverlay"
-        ],
-        "supported_variants": [
-          "DEVICE"
-        ],
-        "system_shared_libs": [
-          "none"
-        ]
-      },
       "SettingsComponentTests": {
         "class": [
           "APPS"
@@ -130082,25 +129034,6 @@
         "module_name": "SettingsGoogleSyntheticOverlay",
         "path": [
           "device/google/gs-common/synthetic_overlays/SettingsGoogle"
-        ],
-        "supported_variants": [
-          "DEVICE"
-        ],
-        "system_shared_libs": [
-          "none"
-        ]
-      },
-      "SettingsHuskyOverlay": {
-        "class": [
-          "ETC"
-        ],
-        "installed": [
-          "out/target/product/komodo/product/overlay/SettingsHuskyOverlay.apk"
-        ],
-        "make_generated_module_info": "true",
-        "module_name": "SettingsHuskyOverlay",
-        "path": [
-          "device/google/shusky/husky/overlay_packages/SettingsHuskyOverlay"
         ],
         "supported_variants": [
           "DEVICE"
@@ -130156,25 +129089,6 @@
         "module_name": "SettingsIntelligenceGoogleSyntheticOverlay",
         "path": [
           "device/google/gs-common/synthetic_overlays/SettingsIntelligenceGoogle"
-        ],
-        "supported_variants": [
-          "DEVICE"
-        ],
-        "system_shared_libs": [
-          "none"
-        ]
-      },
-      "SettingsKomodoOverlay": {
-        "class": [
-          "ETC"
-        ],
-        "installed": [
-          "out/target/product/komodo/product/overlay/SettingsKomodoOverlay.apk"
-        ],
-        "make_generated_module_info": "true",
-        "module_name": "SettingsKomodoOverlay",
-        "path": [
-          "device/google/caimito/komodo/overlay_packages/SettingsKomodoOverlay"
         ],
         "supported_variants": [
           "DEVICE"
@@ -131080,25 +129994,6 @@
           "DEVICE"
         ]
       },
-      "SettingsLibShell__komodo__auto_generated_rro_vendor": {
-        "class": [
-          "APPS"
-        ],
-        "installed": [
-          "out/target/product/komodo/vendor/overlay/SettingsLibShell__komodo__auto_generated_rro_vendor.apk"
-        ],
-        "make_generated_module_info": "true",
-        "module_name": "SettingsLibShell__komodo__auto_generated_rro_vendor",
-        "path": [
-          "frameworks/base/packages/SettingsLib/tests/robotests"
-        ],
-        "supported_variants": [
-          "DEVICE"
-        ],
-        "system_shared_libs": [
-          "none"
-        ]
-      },
       "SettingsLibSliderPreference": {
         "class": [
           "JAVA_LIBRARIES"
@@ -131308,234 +130203,6 @@
           "none"
         ]
       },
-      "SettingsOverlayG03Z5": {
-        "class": [
-          "ETC"
-        ],
-        "installed": [
-          "out/target/product/komodo/product/overlay/SettingsOverlayG03Z5.apk"
-        ],
-        "make_generated_module_info": "true",
-        "module_name": "SettingsOverlayG03Z5",
-        "path": [
-          "device/google/pantah/panther/overlay_packages/SettingsOverlayG03Z5"
-        ],
-        "supported_variants": [
-          "DEVICE"
-        ],
-        "system_shared_libs": [
-          "none"
-        ]
-      },
-      "SettingsOverlayG0DZQ": {
-        "class": [
-          "ETC"
-        ],
-        "installed": [
-          "out/target/product/komodo/product/overlay/SettingsOverlayG0DZQ.apk"
-        ],
-        "make_generated_module_info": "true",
-        "module_name": "SettingsOverlayG0DZQ",
-        "path": [
-          "device/google/lynx/lynx/overlay_packages/SettingsOverlayG0DZQ"
-        ],
-        "supported_variants": [
-          "DEVICE"
-        ],
-        "system_shared_libs": [
-          "none"
-        ]
-      },
-      "SettingsOverlayG82U8": {
-        "class": [
-          "ETC"
-        ],
-        "installed": [
-          "out/target/product/komodo/product/overlay/SettingsOverlayG82U8.apk"
-        ],
-        "make_generated_module_info": "true",
-        "module_name": "SettingsOverlayG82U8",
-        "path": [
-          "device/google/lynx/lynx/overlay_packages/SettingsOverlayG82U8"
-        ],
-        "supported_variants": [
-          "DEVICE"
-        ],
-        "system_shared_libs": [
-          "none"
-        ]
-      },
-      "SettingsOverlayGE2AE": {
-        "class": [
-          "ETC"
-        ],
-        "installed": [
-          "out/target/product/komodo/product/overlay/SettingsOverlayGE2AE.apk"
-        ],
-        "make_generated_module_info": "true",
-        "module_name": "SettingsOverlayGE2AE",
-        "path": [
-          "device/google/pantah/cheetah/overlay_packages/SettingsOverlayGE2AE"
-        ],
-        "supported_variants": [
-          "DEVICE"
-        ],
-        "system_shared_libs": [
-          "none"
-        ]
-      },
-      "SettingsOverlayGFE4J": {
-        "class": [
-          "ETC"
-        ],
-        "installed": [
-          "out/target/product/komodo/product/overlay/SettingsOverlayGFE4J.apk"
-        ],
-        "make_generated_module_info": "true",
-        "module_name": "SettingsOverlayGFE4J",
-        "path": [
-          "device/google/pantah/cheetah/overlay_packages/SettingsOverlayGFE4J"
-        ],
-        "supported_variants": [
-          "DEVICE"
-        ],
-        "system_shared_libs": [
-          "none"
-        ]
-      },
-      "SettingsOverlayGHL1X": {
-        "class": [
-          "ETC"
-        ],
-        "installed": [
-          "out/target/product/komodo/product/overlay/SettingsOverlayGHL1X.apk"
-        ],
-        "make_generated_module_info": "true",
-        "module_name": "SettingsOverlayGHL1X",
-        "path": [
-          "device/google/lynx/lynx/overlay_packages/SettingsOverlayGHL1X"
-        ],
-        "supported_variants": [
-          "DEVICE"
-        ],
-        "system_shared_libs": [
-          "none"
-        ]
-      },
-      "SettingsOverlayGP4BC": {
-        "class": [
-          "ETC"
-        ],
-        "installed": [
-          "out/target/product/komodo/product/overlay/SettingsOverlayGP4BC.apk"
-        ],
-        "make_generated_module_info": "true",
-        "module_name": "SettingsOverlayGP4BC",
-        "path": [
-          "device/google/pantah/cheetah/overlay_packages/SettingsOverlayGP4BC"
-        ],
-        "supported_variants": [
-          "DEVICE"
-        ],
-        "system_shared_libs": [
-          "none"
-        ]
-      },
-      "SettingsOverlayGQML3": {
-        "class": [
-          "ETC"
-        ],
-        "installed": [
-          "out/target/product/komodo/product/overlay/SettingsOverlayGQML3.apk"
-        ],
-        "make_generated_module_info": "true",
-        "module_name": "SettingsOverlayGQML3",
-        "path": [
-          "device/google/pantah/panther/overlay_packages/SettingsOverlayGQML3"
-        ],
-        "supported_variants": [
-          "DEVICE"
-        ],
-        "system_shared_libs": [
-          "none"
-        ]
-      },
-      "SettingsOverlayGTU8P": {
-        "class": [
-          "ETC"
-        ],
-        "installed": [
-          "out/target/product/komodo/product/overlay/SettingsOverlayGTU8P.apk"
-        ],
-        "make_generated_module_info": "true",
-        "module_name": "SettingsOverlayGTU8P",
-        "path": [
-          "device/google/tangorpro/tangorpro/overlay_packages/SettingsOverlayGTU8P"
-        ],
-        "supported_variants": [
-          "DEVICE"
-        ],
-        "system_shared_libs": [
-          "none"
-        ]
-      },
-      "SettingsOverlayGVU6C": {
-        "class": [
-          "ETC"
-        ],
-        "installed": [
-          "out/target/product/komodo/product/overlay/SettingsOverlayGVU6C.apk"
-        ],
-        "make_generated_module_info": "true",
-        "module_name": "SettingsOverlayGVU6C",
-        "path": [
-          "device/google/pantah/panther/overlay_packages/SettingsOverlayGVU6C"
-        ],
-        "supported_variants": [
-          "DEVICE"
-        ],
-        "system_shared_libs": [
-          "none"
-        ]
-      },
-      "SettingsOverlayGVU6C_VN": {
-        "class": [
-          "ETC"
-        ],
-        "installed": [
-          "out/target/product/komodo/product/overlay/SettingsOverlayGVU6C_VN.apk"
-        ],
-        "make_generated_module_info": "true",
-        "module_name": "SettingsOverlayGVU6C_VN",
-        "path": [
-          "device/google/pantah/panther/overlay_packages/SettingsOverlayGVU6C_VN"
-        ],
-        "supported_variants": [
-          "DEVICE"
-        ],
-        "system_shared_libs": [
-          "none"
-        ]
-      },
-      "SettingsOverlayGWKK3": {
-        "class": [
-          "ETC"
-        ],
-        "installed": [
-          "out/target/product/komodo/product/overlay/SettingsOverlayGWKK3.apk"
-        ],
-        "make_generated_module_info": "true",
-        "module_name": "SettingsOverlayGWKK3",
-        "path": [
-          "device/google/lynx/lynx/overlay_packages/SettingsOverlayGWKK3"
-        ],
-        "supported_variants": [
-          "DEVICE"
-        ],
-        "system_shared_libs": [
-          "none"
-        ]
-      },
       "SettingsPerfTests": {
         "class": [
           "APPS"
@@ -131623,25 +130290,6 @@
           "tests"
         ]
       },
-      "SettingsProvider__komodo__auto_generated_rro_vendor": {
-        "class": [
-          "APPS"
-        ],
-        "installed": [
-          "out/target/product/komodo/vendor/overlay/SettingsProvider__komodo__auto_generated_rro_vendor.apk"
-        ],
-        "make_generated_module_info": "true",
-        "module_name": "SettingsProvider__komodo__auto_generated_rro_vendor",
-        "path": [
-          "frameworks/base/packages/SettingsProvider"
-        ],
-        "supported_variants": [
-          "DEVICE"
-        ],
-        "system_shared_libs": [
-          "none"
-        ]
-      },
       "SettingsRoboTestStub": {
         "class": [
           "APPS"
@@ -131657,25 +130305,6 @@
         ],
         "supported_variants": [
           "DEVICE"
-        ]
-      },
-      "SettingsRoboTestStub__komodo__auto_generated_rro_vendor": {
-        "class": [
-          "APPS"
-        ],
-        "installed": [
-          "out/target/product/komodo/vendor/overlay/SettingsRoboTestStub__komodo__auto_generated_rro_vendor.apk"
-        ],
-        "make_generated_module_info": "true",
-        "module_name": "SettingsRoboTestStub__komodo__auto_generated_rro_vendor",
-        "path": [
-          "packages/apps/Settings/tests/robotests"
-        ],
-        "supported_variants": [
-          "DEVICE"
-        ],
-        "system_shared_libs": [
-          "none"
         ]
       },
       "SettingsRoboTests": {
@@ -131720,25 +130349,6 @@
           "none"
         ]
       },
-      "SettingsShibaOverlay": {
-        "class": [
-          "ETC"
-        ],
-        "installed": [
-          "out/target/product/komodo/product/overlay/SettingsShibaOverlay.apk"
-        ],
-        "make_generated_module_info": "true",
-        "module_name": "SettingsShibaOverlay",
-        "path": [
-          "device/google/shusky/shiba/overlay_packages/SettingsShibaOverlay"
-        ],
-        "supported_variants": [
-          "DEVICE"
-        ],
-        "system_shared_libs": [
-          "none"
-        ]
-      },
       "SettingsSpaUnitTests": {
         "class": [
           "APPS"
@@ -131755,44 +130365,6 @@
         ],
         "tags": [
           "tests"
-        ]
-      },
-      "SettingsTeguOverlay": {
-        "class": [
-          "ETC"
-        ],
-        "installed": [
-          "out/target/product/komodo/product/overlay/SettingsTeguOverlay.apk"
-        ],
-        "make_generated_module_info": "true",
-        "module_name": "SettingsTeguOverlay",
-        "path": [
-          "device/google/tegu/overlay_packages/SettingsTeguOverlay"
-        ],
-        "supported_variants": [
-          "DEVICE"
-        ],
-        "system_shared_libs": [
-          "none"
-        ]
-      },
-      "SettingsTokayOverlay": {
-        "class": [
-          "ETC"
-        ],
-        "installed": [
-          "out/target/product/komodo/product/overlay/SettingsTokayOverlay.apk"
-        ],
-        "make_generated_module_info": "true",
-        "module_name": "SettingsTokayOverlay",
-        "path": [
-          "device/google/caimito/tokay/overlay_packages/SettingsTokayOverlay"
-        ],
-        "supported_variants": [
-          "DEVICE"
-        ],
-        "system_shared_libs": [
-          "none"
         ]
       },
       "SettingsUITests": {
@@ -131829,25 +130401,6 @@
         ],
         "tags": [
           "tests"
-        ]
-      },
-      "Settings__komodo__auto_generated_rro_vendor": {
-        "class": [
-          "APPS"
-        ],
-        "installed": [
-          "out/target/product/komodo/vendor/overlay/Settings__komodo__auto_generated_rro_vendor.apk"
-        ],
-        "make_generated_module_info": "true",
-        "module_name": "Settings__komodo__auto_generated_rro_vendor",
-        "path": [
-          "packages/apps/Settings"
-        ],
-        "supported_variants": [
-          "DEVICE"
-        ],
-        "system_shared_libs": [
-          "none"
         ]
       },
       "Settings_robolectric_meta_service_file": {
@@ -133395,25 +131948,6 @@
           "DEVICE"
         ]
       },
-      "SpaPrivilegedRoboTestStub__komodo__auto_generated_rro_vendor": {
-        "class": [
-          "APPS"
-        ],
-        "installed": [
-          "out/target/product/komodo/vendor/overlay/SpaPrivilegedRoboTestStub__komodo__auto_generated_rro_vendor.apk"
-        ],
-        "make_generated_module_info": "true",
-        "module_name": "SpaPrivilegedRoboTestStub__komodo__auto_generated_rro_vendor",
-        "path": [
-          "frameworks/base/packages/SettingsLib/SpaPrivileged/tests/robotests"
-        ],
-        "supported_variants": [
-          "DEVICE"
-        ],
-        "system_shared_libs": [
-          "none"
-        ]
-      },
       "SpaPrivilegedRoboTests": {
         "class": [
           "JAVA_LIBRARIES"
@@ -134466,25 +133000,6 @@
           "tests"
         ]
       },
-      "StorageManager__komodo__auto_generated_rro_vendor": {
-        "class": [
-          "APPS"
-        ],
-        "installed": [
-          "out/target/product/komodo/vendor/overlay/StorageManager__komodo__auto_generated_rro_vendor.apk"
-        ],
-        "make_generated_module_info": "true",
-        "module_name": "StorageManager__komodo__auto_generated_rro_vendor",
-        "path": [
-          "packages/apps/StorageManager"
-        ],
-        "supported_variants": [
-          "DEVICE"
-        ],
-        "system_shared_libs": [
-          "none"
-        ]
-      },
       "StorageTestCodeProvider": {
         "class": [
           "APPS"
@@ -135244,25 +133759,6 @@
           "none"
         ]
       },
-      "SystemUIGo__komodo__auto_generated_rro_vendor": {
-        "class": [
-          "APPS"
-        ],
-        "installed": [
-          "out/target/product/komodo/vendor/overlay/SystemUIGo__komodo__auto_generated_rro_vendor.apk"
-        ],
-        "make_generated_module_info": "true",
-        "module_name": "SystemUIGo__komodo__auto_generated_rro_vendor",
-        "path": [
-          "packages/apps/SystemUIGo"
-        ],
-        "supported_variants": [
-          "DEVICE"
-        ],
-        "system_shared_libs": [
-          "none"
-        ]
-      },
       "SystemUIGoogleSyntheticOverlay": {
         "class": [
           "ETC"
@@ -135368,25 +133864,6 @@
           "DEVICE"
         ]
       },
-      "SystemUIRobo-stub__komodo__auto_generated_rro_vendor": {
-        "class": [
-          "APPS"
-        ],
-        "installed": [
-          "out/target/product/komodo/vendor/overlay/SystemUIRobo-stub__komodo__auto_generated_rro_vendor.apk"
-        ],
-        "make_generated_module_info": "true",
-        "module_name": "SystemUIRobo-stub__komodo__auto_generated_rro_vendor",
-        "path": [
-          "frameworks/base/packages/SystemUI"
-        ],
-        "supported_variants": [
-          "DEVICE"
-        ],
-        "system_shared_libs": [
-          "none"
-        ]
-      },
       "SystemUIShaderLib": {
         "class": [
           "JAVA_LIBRARIES"
@@ -135490,25 +133967,6 @@
         "module_name": "SystemUIUnfoldLib",
         "path": [
           "frameworks/base/packages/SystemUI/unfold"
-        ],
-        "supported_variants": [
-          "DEVICE"
-        ],
-        "system_shared_libs": [
-          "none"
-        ]
-      },
-      "SystemUI__komodo__auto_generated_rro_vendor": {
-        "class": [
-          "APPS"
-        ],
-        "installed": [
-          "out/target/product/komodo/vendor/overlay/SystemUI__komodo__auto_generated_rro_vendor.apk"
-        ],
-        "make_generated_module_info": "true",
-        "module_name": "SystemUI__komodo__auto_generated_rro_vendor",
-        "path": [
-          "frameworks/base/packages/SystemUI"
         ],
         "supported_variants": [
           "DEVICE"
@@ -135824,25 +134282,6 @@
           "tests"
         ]
       },
-      "TeleService__komodo__auto_generated_rro_vendor": {
-        "class": [
-          "APPS"
-        ],
-        "installed": [
-          "out/target/product/komodo/vendor/overlay/TeleService__komodo__auto_generated_rro_vendor.apk"
-        ],
-        "make_generated_module_info": "true",
-        "module_name": "TeleService__komodo__auto_generated_rro_vendor",
-        "path": [
-          "packages/services/Telephony"
-        ],
-        "supported_variants": [
-          "DEVICE"
-        ],
-        "system_shared_libs": [
-          "none"
-        ]
-      },
       "TeleService__nosdcard__auto_generated_characteristics_rro": {
         "class": [
           "ETC"
@@ -136140,25 +134579,6 @@
           "DEVICE"
         ]
       },
-      "TelephonyProviderHsum__komodo__auto_generated_rro_vendor": {
-        "class": [
-          "APPS"
-        ],
-        "installed": [
-          "out/target/product/komodo/vendor/overlay/TelephonyProviderHsum__komodo__auto_generated_rro_vendor.apk"
-        ],
-        "make_generated_module_info": "true",
-        "module_name": "TelephonyProviderHsum__komodo__auto_generated_rro_vendor",
-        "path": [
-          "packages/providers/TelephonyProvider"
-        ],
-        "supported_variants": [
-          "DEVICE"
-        ],
-        "system_shared_libs": [
-          "none"
-        ]
-      },
       "TelephonyProviderHsum__nosdcard__auto_generated_characteristics_rro": {
         "class": [
           "ETC"
@@ -136210,25 +134630,6 @@
         ],
         "tags": [
           "tests"
-        ]
-      },
-      "TelephonyProvider__komodo__auto_generated_rro_vendor": {
-        "class": [
-          "APPS"
-        ],
-        "installed": [
-          "out/target/product/komodo/vendor/overlay/TelephonyProvider__komodo__auto_generated_rro_vendor.apk"
-        ],
-        "make_generated_module_info": "true",
-        "module_name": "TelephonyProvider__komodo__auto_generated_rro_vendor",
-        "path": [
-          "packages/providers/TelephonyProvider"
-        ],
-        "supported_variants": [
-          "DEVICE"
-        ],
-        "system_shared_libs": [
-          "none"
         ]
       },
       "TelephonyProvider__nosdcard__auto_generated_characteristics_rro": {
@@ -138657,25 +137058,6 @@
           "tests"
         ]
       },
-      "Traceur__komodo__auto_generated_rro_vendor": {
-        "class": [
-          "APPS"
-        ],
-        "installed": [
-          "out/target/product/komodo/vendor/overlay/Traceur__komodo__auto_generated_rro_vendor.apk"
-        ],
-        "make_generated_module_info": "true",
-        "module_name": "Traceur__komodo__auto_generated_rro_vendor",
-        "path": [
-          "packages/apps/Traceur"
-        ],
-        "supported_variants": [
-          "DEVICE"
-        ],
-        "system_shared_libs": [
-          "none"
-        ]
-      },
       "TracingTests": {
         "class": [
           "APPS"
@@ -139507,25 +137889,6 @@
           "DEVICE"
         ]
       },
-      "TvSettingsDebug__komodo__auto_generated_rro_vendor": {
-        "class": [
-          "APPS"
-        ],
-        "installed": [
-          "out/target/product/komodo/vendor/overlay/TvSettingsDebug__komodo__auto_generated_rro_vendor.apk"
-        ],
-        "make_generated_module_info": "true",
-        "module_name": "TvSettingsDebug__komodo__auto_generated_rro_vendor",
-        "path": [
-          "packages/apps/TvSettings"
-        ],
-        "supported_variants": [
-          "DEVICE"
-        ],
-        "system_shared_libs": [
-          "none"
-        ]
-      },
       "TvSettingsLib": {
         "class": [
           "JAVA_LIBRARIES"
@@ -139656,63 +138019,6 @@
           "DEVICE"
         ]
       },
-      "TvSettingsTwoPanelDebug__komodo__auto_generated_rro_vendor": {
-        "class": [
-          "APPS"
-        ],
-        "installed": [
-          "out/target/product/komodo/vendor/overlay/TvSettingsTwoPanelDebug__komodo__auto_generated_rro_vendor.apk"
-        ],
-        "make_generated_module_info": "true",
-        "module_name": "TvSettingsTwoPanelDebug__komodo__auto_generated_rro_vendor",
-        "path": [
-          "packages/apps/TvSettings"
-        ],
-        "supported_variants": [
-          "DEVICE"
-        ],
-        "system_shared_libs": [
-          "none"
-        ]
-      },
-      "TvSettingsTwoPanel__komodo__auto_generated_rro_vendor": {
-        "class": [
-          "APPS"
-        ],
-        "installed": [
-          "out/target/product/komodo/vendor/overlay/TvSettingsTwoPanel__komodo__auto_generated_rro_vendor.apk"
-        ],
-        "make_generated_module_info": "true",
-        "module_name": "TvSettingsTwoPanel__komodo__auto_generated_rro_vendor",
-        "path": [
-          "packages/apps/TvSettings"
-        ],
-        "supported_variants": [
-          "DEVICE"
-        ],
-        "system_shared_libs": [
-          "none"
-        ]
-      },
-      "TvSettings__komodo__auto_generated_rro_vendor": {
-        "class": [
-          "APPS"
-        ],
-        "installed": [
-          "out/target/product/komodo/vendor/overlay/TvSettings__komodo__auto_generated_rro_vendor.apk"
-        ],
-        "make_generated_module_info": "true",
-        "module_name": "TvSettings__komodo__auto_generated_rro_vendor",
-        "path": [
-          "packages/apps/TvSettings"
-        ],
-        "supported_variants": [
-          "DEVICE"
-        ],
-        "system_shared_libs": [
-          "none"
-        ]
-      },
       "TvSliceLib": {
         "class": [
           "JAVA_LIBRARIES"
@@ -139798,25 +138104,6 @@
         ],
         "tags": [
           "tests"
-        ]
-      },
-      "TvSystemUI__komodo__auto_generated_rro_vendor": {
-        "class": [
-          "APPS"
-        ],
-        "installed": [
-          "out/target/product/komodo/vendor/overlay/TvSystemUI__komodo__auto_generated_rro_vendor.apk"
-        ],
-        "make_generated_module_info": "true",
-        "module_name": "TvSystemUI__komodo__auto_generated_rro_vendor",
-        "path": [
-          "packages/apps/TvSystemUI"
-        ],
-        "supported_variants": [
-          "DEVICE"
-        ],
-        "system_shared_libs": [
-          "none"
         ]
       },
       "TvTunerRoboTests": {
@@ -141195,101 +139482,6 @@
         "module_name": "UwbGeneratedPackets_rust",
         "path": [
           "external/uwb/src"
-        ],
-        "supported_variants": [
-          "DEVICE"
-        ],
-        "system_shared_libs": [
-          "none"
-        ]
-      },
-      "UwbOverlayCM4": {
-        "class": [
-          "ETC"
-        ],
-        "installed": [
-          "out/target/product/komodo/product/overlay/UwbOverlayCM4/UwbOverlayCM4.apk"
-        ],
-        "make_generated_module_info": "true",
-        "module_name": "UwbOverlayCM4",
-        "path": [
-          "device/google/caimito/caiman/rro_overlays/UwbOverlay"
-        ],
-        "supported_variants": [
-          "DEVICE"
-        ],
-        "system_shared_libs": [
-          "none"
-        ]
-      },
-      "UwbOverlayCT3": {
-        "class": [
-          "ETC"
-        ],
-        "installed": [
-          "out/target/product/komodo/product/overlay/UwbOverlayCT3/UwbOverlayCT3.apk"
-        ],
-        "make_generated_module_info": "true",
-        "module_name": "UwbOverlayCT3",
-        "path": [
-          "device/google/comet/rro_overlays/UwbOverlay"
-        ],
-        "supported_variants": [
-          "DEVICE"
-        ],
-        "system_shared_libs": [
-          "none"
-        ]
-      },
-      "UwbOverlayHK3": {
-        "class": [
-          "ETC"
-        ],
-        "installed": [
-          "out/target/product/komodo/product/overlay/UwbOverlayHK3/UwbOverlayHK3.apk"
-        ],
-        "make_generated_module_info": "true",
-        "module_name": "UwbOverlayHK3",
-        "path": [
-          "device/google/shusky/husky/rro_overlays/UwbOverlay"
-        ],
-        "supported_variants": [
-          "DEVICE"
-        ],
-        "system_shared_libs": [
-          "none"
-        ]
-      },
-      "UwbOverlayKM4": {
-        "class": [
-          "ETC"
-        ],
-        "installed": [
-          "out/target/product/komodo/product/overlay/UwbOverlayKM4/UwbOverlayKM4.apk"
-        ],
-        "make_generated_module_info": "true",
-        "module_name": "UwbOverlayKM4",
-        "path": [
-          "device/google/caimito/komodo/rro_overlays/UwbOverlay"
-        ],
-        "supported_variants": [
-          "DEVICE"
-        ],
-        "system_shared_libs": [
-          "none"
-        ]
-      },
-      "UwbOverlayT6pro": {
-        "class": [
-          "ETC"
-        ],
-        "installed": [
-          "out/target/product/komodo/product/overlay/UwbOverlayT6pro/UwbOverlayT6pro.apk"
-        ],
-        "make_generated_module_info": "true",
-        "module_name": "UwbOverlayT6pro",
-        "path": [
-          "device/google/tangorpro/rro_overlays/UwbOverlay"
         ],
         "supported_variants": [
           "DEVICE"
@@ -147492,63 +145684,6 @@
           "tests"
         ]
       },
-      "WifiOverlay2023": {
-        "class": [
-          "ETC"
-        ],
-        "installed": [
-          "out/target/product/komodo/product/overlay/WifiOverlay2023/WifiOverlay2023.apk"
-        ],
-        "make_generated_module_info": "true",
-        "module_name": "WifiOverlay2023",
-        "path": [
-          "device/google/shusky/rro_overlays/WifiOverlay"
-        ],
-        "supported_variants": [
-          "DEVICE"
-        ],
-        "system_shared_libs": [
-          "none"
-        ]
-      },
-      "WifiOverlay2023Mid": {
-        "class": [
-          "ETC"
-        ],
-        "installed": [
-          "out/target/product/komodo/product/overlay/WifiOverlay2023Mid/WifiOverlay2023Mid.apk"
-        ],
-        "make_generated_module_info": "true",
-        "module_name": "WifiOverlay2023Mid",
-        "path": [
-          "device/google/lynx/rro_overlays/WifiOverlay"
-        ],
-        "supported_variants": [
-          "DEVICE"
-        ],
-        "system_shared_libs": [
-          "none"
-        ]
-      },
-      "WifiOverlay2024": {
-        "class": [
-          "ETC"
-        ],
-        "installed": [
-          "out/target/product/komodo/product/overlay/WifiOverlay2024/WifiOverlay2024.apk"
-        ],
-        "make_generated_module_info": "true",
-        "module_name": "WifiOverlay2024",
-        "path": [
-          "device/google/caimito/rro_overlays/WifiOverlay"
-        ],
-        "supported_variants": [
-          "DEVICE"
-        ],
-        "system_shared_libs": [
-          "none"
-        ]
-      },
       "WifiOverlay2024Mid": {
         "class": [
           "ETC"
@@ -147560,63 +145695,6 @@
         "module_name": "WifiOverlay2024Mid",
         "path": [
           "device/google/akita/rro_overlays/WifiOverlay"
-        ],
-        "supported_variants": [
-          "DEVICE"
-        ],
-        "system_shared_libs": [
-          "none"
-        ]
-      },
-      "WifiOverlay2024Mid_CT3": {
-        "class": [
-          "ETC"
-        ],
-        "installed": [
-          "out/target/product/komodo/product/overlay/WifiOverlay2024Mid_CT3/WifiOverlay2024Mid_CT3.apk"
-        ],
-        "make_generated_module_info": "true",
-        "module_name": "WifiOverlay2024Mid_CT3",
-        "path": [
-          "device/google/comet/rro_overlays/WifiOverlay"
-        ],
-        "supported_variants": [
-          "DEVICE"
-        ],
-        "system_shared_libs": [
-          "none"
-        ]
-      },
-      "WifiOverlay2024_M25": {
-        "class": [
-          "ETC"
-        ],
-        "installed": [
-          "out/target/product/komodo/product/overlay/WifiOverlay2024_M25/WifiOverlay2024_M25.apk"
-        ],
-        "make_generated_module_info": "true",
-        "module_name": "WifiOverlay2024_M25",
-        "path": [
-          "device/google/tegu/rro_overlays/WifiOverlay"
-        ],
-        "supported_variants": [
-          "DEVICE"
-        ],
-        "system_shared_libs": [
-          "none"
-        ]
-      },
-      "WifiOverlayT6pro": {
-        "class": [
-          "ETC"
-        ],
-        "installed": [
-          "out/target/product/komodo/product/overlay/WifiOverlayT6pro/WifiOverlayT6pro.apk"
-        ],
-        "make_generated_module_info": "true",
-        "module_name": "WifiOverlayT6pro",
-        "path": [
-          "device/google/tangorpro/rro_overlays/WifiOverlay"
         ],
         "supported_variants": [
           "DEVICE"
@@ -148548,6 +146626,24 @@
         ],
         "supported_variants": [
           "DEVICE"
+        ],
+        "system_shared_libs": [
+          "none"
+        ]
+      },
+      "aapt2_proto_java": {
+        "class": [
+          "JAVA_LIBRARIES"
+        ],
+        "installed": [
+          "out/host/linux-x86/framework/aapt2_proto_java.jar"
+        ],
+        "module_name": "aapt2_proto_java",
+        "path": [
+          "frameworks/base/tools/aapt2"
+        ],
+        "supported_variants": [
+          "HOST"
         ],
         "system_shared_libs": [
           "none"
@@ -442724,6 +440820,28 @@
           "libm"
         ]
       },
+      "arsclib": {
+        "class": [
+          "JAVA_LIBRARIES"
+        ],
+        "installed": [
+          "out/host/linux-x86/bin/arsclib",
+          "out/host/linux-x86/framework/arsclib.jar"
+        ],
+        "module_name": "arsclib",
+        "path": [
+          "tools/arsclib"
+        ],
+        "required": [
+          "aapt2"
+        ],
+        "supported_variants": [
+          "HOST"
+        ],
+        "system_shared_libs": [
+          "none"
+        ]
+      },
       "art-aconfig-flags-java-lib": {
         "class": [
           "JAVA_LIBRARIES"
@@ -633900,25 +632018,6 @@
         ],
         "make_generated_module_info": "true",
         "module_name": "framework-res-package-jar",
-        "path": [
-          "frameworks/base/core/res"
-        ],
-        "supported_variants": [
-          "DEVICE"
-        ],
-        "system_shared_libs": [
-          "none"
-        ]
-      },
-      "framework-res__komodo__auto_generated_rro_vendor": {
-        "class": [
-          "APPS"
-        ],
-        "installed": [
-          "out/target/product/komodo/vendor/overlay/framework-res__komodo__auto_generated_rro_vendor.apk"
-        ],
-        "make_generated_module_info": "true",
-        "module_name": "framework-res__komodo__auto_generated_rro_vendor",
         "path": [
           "frameworks/base/core/res"
         ],
