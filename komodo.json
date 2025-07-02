@@ -3270,8 +3270,6 @@
       "vendor/bin/hw/android.hardware.security.secretkeeper.trusty",
       "vendor/bin/hw/android.hardware.sensors-service.multihal",
       "vendor/bin/hw/android.hardware.thermal-service.pixel",
-      "vendor/bin/hw/android.hardware.usb-service",
-      "vendor/bin/hw/android.hardware.usb.gadget-service",
       "vendor/bin/hw/hostapd",
       "vendor/bin/hw/wpa_supplicant",
       "vendor/bin/hwclock",
@@ -3459,7 +3457,6 @@
       "vendor/etc/init/android.hardware.sensors-service-multihal.rc",
       "vendor/etc/init/android.hardware.thermal-service.pixel.rc",
       "vendor/etc/init/android.hardware.usb-service-i2c6.rc",
-      "vendor/etc/init/android.hardware.usb.gadget-service.rc",
       "vendor/etc/init/android.hardware.wifi.supplicant-service.rc",
       "vendor/etc/init/atrace_categories.rc",
       "vendor/etc/init/boringssl_self_test.rc",
@@ -3570,15 +3567,12 @@
       "vendor/etc/vintf/manifest/android.hardware.security.secretkeeper.trusty.xml",
       "vendor/etc/vintf/manifest/android.hardware.sensors-multihal.xml",
       "vendor/etc/vintf/manifest/android.hardware.thermal-service.pixel.xml",
-      "vendor/etc/vintf/manifest/android.hardware.usb-service.xml",
-      "vendor/etc/vintf/manifest/android.hardware.usb.gadget-service.xml",
       "vendor/etc/vintf/manifest/android.hardware.wifi.hostapd.xml",
       "vendor/etc/vintf/manifest/android.hardware.wifi.supplicant.xml",
       "vendor/etc/vintf/manifest/health-storage-default.xml",
       "vendor/etc/vintf/manifest/nfc-service-default.xml",
       "vendor/etc/wifi/wpa_supplicant.conf",
       "vendor/lib/modules",
-      "vendor/lib64/android.frameworks.stats-V1-ndk.so",
       "vendor/lib64/android.frameworks.stats-V2-ndk.so",
       "vendor/lib64/android.hardware.audio.common-V4-ndk.so",
       "vendor/lib64/android.hardware.audio.effect-V3-ndk.so",
@@ -3607,9 +3601,6 @@
       "vendor/lib64/android.hardware.thermal-V3-ndk.so",
       "vendor/lib64/android.hardware.thermal@1.0.so",
       "vendor/lib64/android.hardware.thermal@2.0.so",
-      "vendor/lib64/android.hardware.usb-V3-ndk.so",
-      "vendor/lib64/android.hardware.usb.gadget-V1-ndk.so",
-      "vendor/lib64/android.hardware.usb.gadget@1.0.so",
       "vendor/lib64/android.hardware.wifi.common-V2-ndk.so",
       "vendor/lib64/android.hardware.wifi.hostapd-V3-ndk.so",
       "vendor/lib64/android.hardware.wifi.supplicant-V4-ndk.so",
@@ -3675,7 +3666,6 @@
       "vendor/lib64/libstd.dylib.so",
       "vendor/lib64/libtinyxml2.so",
       "vendor/lib64/libtrusty.so",
-      "vendor/lib64/libusbhost.so",
       "vendor/lib64/libutils.so",
       "vendor/lib64/libvibratorutils.so",
       "vendor/lib64/libwpa_client.so",
@@ -3811,7 +3801,7 @@
           "ro.system.product.cpu.abilist": "arm64-v8a",
           "ro.system.product.cpu.abilist32": "",
           "ro.system.product.cpu.abilist64": "arm64-v8a",
-          "ro.system.build.date": "Sun Jun 29 00:00:00 UTC 2025",
+          "ro.system.build.date": "Sat Jun 28 20:00:00 EDT 2025",
           "ro.system.build.date.utc": "1751155200",
           "ro.system.build.fingerprint": "google/komodo/komodo:16/BP2A.250605.031.A2/2025062900:user/test-keys",
           "ro.system.build.id": "BP2A.250605.031.A2",
@@ -3838,7 +3828,7 @@
           "ro.build.version.security_patch": "2025-07-01",
           "ro.build.version.base_os": "",
           "ro.build.version.min_supported_target_sdk": "28",
-          "ro.build.date": "Sun Jun 29 00:00:00 UTC 2025",
+          "ro.build.date": "Sat Jun 28 20:00:00 EDT 2025",
           "ro.build.date.utc": "1751155200",
           "ro.build.type": "user",
           "ro.build.user": "android-user",
@@ -3920,7 +3910,7 @@
           "ro.product.system_ext.manufacturer": "Google",
           "ro.product.system_ext.model": "Pixel 9 Pro XL",
           "ro.product.system_ext.name": "komodo",
-          "ro.system_ext.build.date": "Sun Jun 29 00:00:00 UTC 2025",
+          "ro.system_ext.build.date": "Sat Jun 28 20:00:00 EDT 2025",
           "ro.system_ext.build.date.utc": "1751155200",
           "ro.system_ext.build.fingerprint": "google/komodo/komodo:16/BP2A.250605.031.A2/2025062900:user/test-keys",
           "ro.system_ext.build.id": "BP2A.250605.031.A2",
@@ -3942,7 +3932,7 @@
           "ro.product.product.manufacturer": "Google",
           "ro.product.product.model": "Pixel 9 Pro XL",
           "ro.product.product.name": "komodo",
-          "ro.product.build.date": "Sun Jun 29 00:00:00 UTC 2025",
+          "ro.product.build.date": "Sat Jun 28 20:00:00 EDT 2025",
           "ro.product.build.date.utc": "1751155200",
           "ro.product.build.fingerprint": "google/komodo/komodo:16/BP2A.250605.031.A2/2025062900:user/test-keys",
           "ro.product.build.id": "BP2A.250605.031.A2",
@@ -4073,7 +4063,7 @@
           "ro.product.vendor_dlkm.manufacturer": "Google",
           "ro.product.vendor_dlkm.model": "Pixel 9 Pro XL",
           "ro.product.vendor_dlkm.name": "komodo",
-          "ro.vendor_dlkm.build.date": "Sun Jun 29 00:00:00 UTC 2025",
+          "ro.vendor_dlkm.build.date": "Sat Jun 28 20:00:00 EDT 2025",
           "ro.vendor_dlkm.build.date.utc": "1751155200",
           "ro.vendor_dlkm.build.fingerprint": "google/komodo/komodo:16/BP2A.250605.031.A2/2025062900:user/test-keys",
           "ro.vendor_dlkm.build.id": "BP2A.250605.031.A2",
@@ -383297,61 +383287,6 @@
           "none"
         ]
       },
-      "android.hardware.usb-service": {
-        "class": [
-          "EXECUTABLES"
-        ],
-        "installed": [
-          "out/target/product/komodo/vendor/bin/hw/android.hardware.usb-service",
-          "out/target/product/komodo/vendor/etc/vintf/manifest/android.hardware.usb-service.xml"
-        ],
-        "module_name": "android.hardware.usb-service",
-        "path": [
-          "device/google/zumapro/usb/usb"
-        ],
-        "shared_libs": [
-          "android.frameworks.stats-V2-ndk.vendor",
-          "android.hardware.thermal-V1-ndk.vendor",
-          "android.hardware.thermal@1.0.vendor",
-          "android.hardware.thermal@2.0.vendor",
-          "android.hardware.usb-V3-ndk.vendor",
-          "android.hardware.usb.gadget-V1-ndk.vendor",
-          "android.hardware.usb.gadget@1.0.vendor",
-          "libaconfig_storage_read_api_cc.vendor",
-          "libbase.vendor",
-          "libbinder.vendor",
-          "libbinder_ndk.vendor",
-          "libc++.vendor",
-          "libc.vendor",
-          "libcutils.vendor",
-          "libdl.vendor",
-          "libhardware.vendor",
-          "libhidlbase.vendor",
-          "liblog.vendor",
-          "libm.vendor",
-          "libprotobuf-cpp-lite.vendor",
-          "libusbhost.vendor",
-          "libutils.vendor",
-          "pixelatoms-cpp",
-          "server_configurable_flags.vendor"
-        ],
-        "static_libs": [
-          "android.hardware.usb.flags-aconfig-c-lib",
-          "libc++demangle.vendor",
-          "libclang_rt.builtins.vendor",
-          "libpixelstats",
-          "libpixelusb-aidl",
-          "libthermalutils.vendor"
-        ],
-        "supported_variants": [
-          "DEVICE"
-        ],
-        "system_shared_libs": [
-          "libc",
-          "libdl",
-          "libm"
-        ]
-      },
       "android.hardware.usb-service.example": {
         "class": [
           "EXECUTABLES"
@@ -384184,46 +384119,6 @@
         ],
         "system_shared_libs": [
           "none"
-        ]
-      },
-      "android.hardware.usb.gadget-service": {
-        "class": [
-          "EXECUTABLES"
-        ],
-        "installed": [
-          "out/target/product/komodo/vendor/bin/hw/android.hardware.usb.gadget-service",
-          "out/target/product/komodo/vendor/etc/init/android.hardware.usb.gadget-service.rc",
-          "out/target/product/komodo/vendor/etc/vintf/manifest/android.hardware.usb.gadget-service.xml"
-        ],
-        "module_name": "android.hardware.usb.gadget-service",
-        "path": [
-          "device/google/zumapro/usb/gadget"
-        ],
-        "shared_libs": [
-          "android.frameworks.stats-V1-ndk.vendor",
-          "android.hardware.usb.gadget-V1-ndk.vendor",
-          "libbase.vendor",
-          "libbinder_ndk.vendor",
-          "libc++.vendor",
-          "libc.vendor",
-          "libcutils.vendor",
-          "libdl.vendor",
-          "liblog.vendor",
-          "libm.vendor",
-          "libutils.vendor"
-        ],
-        "static_libs": [
-          "libc++demangle.vendor",
-          "libclang_rt.builtins.vendor",
-          "libpixelusb-aidl"
-        ],
-        "supported_variants": [
-          "DEVICE"
-        ],
-        "system_shared_libs": [
-          "libc",
-          "libdl",
-          "libm"
         ]
       },
       "android.hardware.usb.gadget-service.example": {
@@ -1169754,6 +1169649,42 @@
           "optional"
         ]
       },
+      "recovery-device_google_zumapro_conf-0": {
+        "class": [
+          "ETC"
+        ],
+        "module_name": "recovery-device_google_zumapro_conf-0",
+        "path": [
+          "device/google/zumapro/conf"
+        ],
+        "supported_variants": [
+          "DEVICE"
+        ],
+        "system_shared_libs": [
+          "none"
+        ],
+        "tags": [
+          "optional"
+        ]
+      },
+      "recovery-device_google_zumapro_conf-1": {
+        "class": [
+          "ETC"
+        ],
+        "module_name": "recovery-device_google_zumapro_conf-1",
+        "path": [
+          "device/google/zumapro/conf"
+        ],
+        "supported_variants": [
+          "DEVICE"
+        ],
+        "system_shared_libs": [
+          "none"
+        ],
+        "tags": [
+          "optional"
+        ]
+      },
       "recovery-fonts-12": {
         "class": [
           "ETC"
@@ -1277137,27 +1277068,6 @@
           "libc",
           "libdl",
           "libm"
-        ]
-      },
-      "usb_service_init_rc_i2c11": {
-        "class": [
-          "ETC"
-        ],
-        "installed": [
-          "out/target/product/komodo/vendor/etc/init/android.hardware.usb-service-i2c11.rc"
-        ],
-        "module_name": "usb_service_init_rc_i2c11",
-        "path": [
-          "device/google/zumapro/usb/usb"
-        ],
-        "supported_variants": [
-          "DEVICE"
-        ],
-        "system_shared_libs": [
-          "none"
-        ],
-        "tags": [
-          "optional"
         ]
       },
       "usb_service_init_rc_i2c6": {
