@@ -3166,9 +3166,6 @@
       "product/overlay/NavigationBarMode3Button/NavigationBarMode3ButtonOverlay.apk",
       "product/overlay/NavigationBarModeGestural/NavigationBarModeGesturalOverlay.apk",
       "product/overlay/NotesRoleEnabled/NotesRoleEnabledOverlay.apk",
-      "product/overlay/SettingsGoogleSyntheticOverlay.apk",
-      "product/overlay/SettingsIntelligenceGoogleSyntheticOverlay.apk",
-      "product/overlay/SystemUIGoogleSyntheticOverlay.apk",
       "product/overlay/TelephonyProvider__nosdcard__auto_generated_characteristics_rro.apk",
       "product/overlay/TeleService__nosdcard__auto_generated_characteristics_rro.apk",
       "product/overlay/TransparentNavigationBar/TransparentNavigationBarOverlay.apk",
@@ -126414,25 +126411,6 @@
           "tests"
         ]
       },
-      "SettingsGoogleSyntheticOverlay": {
-        "class": [
-          "ETC"
-        ],
-        "installed": [
-          "out/target/product/caiman/product/overlay/SettingsGoogleSyntheticOverlay.apk"
-        ],
-        "make_generated_module_info": "true",
-        "module_name": "SettingsGoogleSyntheticOverlay",
-        "path": [
-          "device/google/gs-common/synthetic_overlays/SettingsGoogle"
-        ],
-        "supported_variants": [
-          "DEVICE"
-        ],
-        "system_shared_libs": [
-          "none"
-        ]
-      },
       "SettingsIntelligence": {
         "class": [
           "APPS"
@@ -126461,25 +126439,6 @@
         "module_name": "SettingsIntelligence-core",
         "path": [
           "packages/apps/SettingsIntelligence"
-        ],
-        "supported_variants": [
-          "DEVICE"
-        ],
-        "system_shared_libs": [
-          "none"
-        ]
-      },
-      "SettingsIntelligenceGoogleSyntheticOverlay": {
-        "class": [
-          "ETC"
-        ],
-        "installed": [
-          "out/target/product/caiman/product/overlay/SettingsIntelligenceGoogleSyntheticOverlay.apk"
-        ],
-        "make_generated_module_info": "true",
-        "module_name": "SettingsIntelligenceGoogleSyntheticOverlay",
-        "path": [
-          "device/google/gs-common/synthetic_overlays/SettingsIntelligenceGoogle"
         ],
         "supported_variants": [
           "DEVICE"
@@ -131142,25 +131101,6 @@
         "module_name": "SystemUIGo-core",
         "path": [
           "packages/apps/SystemUIGo"
-        ],
-        "supported_variants": [
-          "DEVICE"
-        ],
-        "system_shared_libs": [
-          "none"
-        ]
-      },
-      "SystemUIGoogleSyntheticOverlay": {
-        "class": [
-          "ETC"
-        ],
-        "installed": [
-          "out/target/product/caiman/product/overlay/SystemUIGoogleSyntheticOverlay.apk"
-        ],
-        "make_generated_module_info": "true",
-        "module_name": "SystemUIGoogleSyntheticOverlay",
-        "path": [
-          "device/google/gs-common/synthetic_overlays/SystemUIGoogle"
         ],
         "supported_variants": [
           "DEVICE"
